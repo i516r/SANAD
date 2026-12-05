@@ -1,0 +1,22 @@
+# إعداد مشروع Python (الخادم الخلفي): الاسم، إصدار Python المطلوب، والمكتبات.
+# التثبيت: pip install -e .  أو  uv sync
+[project]
+name = "sanad-api"
+version = "0.1.0"
+description = "FastAPI backend and local vector RAG for SANAD"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "faiss-cpu>=1.15.1",                # قاعدة المتجهات للبحث الدلالي في ملفات المعرفة
+    "fastapi>=0.141.1",                 # إطار خادم الـ API
+    "fastembed>=0.8.1",                 # نموذج التضمين (Embeddings) المحلي عبر ONNX
+    "httpx>=0.28.1",                    # عميل HTTP (للاختبارات وسكربت التحقق)
+    "langchain-anthropic>=1.7.4",       # الاتصال بالنموذج اللغوي
+    "langchain-community>=0.4.2,<0.5",  # ربط FAISS فقط؛ مثبّت لأن المكتبة متوقفة الصيانة
+    "langchain-core>=1.6.5",            # قوالب الـ prompt وكائنات المستندات
+    "langchain-text-splitters>=1.1.2",  # تقطيع الملفات إلى مقاطع صغيرة
+    "pillow>=11.0.0",                   # قراءة الصور المرفقة وتحويل صيغها
+    "psycopg[binary]>=3.3.6",           # الاتصال بقاعدة PostgreSQL
+    "python-dotenv>=1.0.0",             # قراءة ملف .env
+    "pytest>=9.1.1",                    # تشغيل الاختبارات
+    "uvicorn>=0.54.0",                  # تشغيل خادم FastAPI
+]

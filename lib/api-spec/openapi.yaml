@@ -1,0 +1,505 @@
+# عقد الـ API (OpenAPI): يصف كل مسارات الخادم وشكل بيانات الطلب والرد.
+# منه تُولَّد مكتبتا api-client-react وapi-zod تلقائيًا (انظر orval.config.ts).
+# كل المسارات تبدأ بـ /api، والخادم الذي ينفّذها مكتوب بـ Python في artifacts/api-server/python.
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: advisor
+    description: Project management advisor
+  - name: auth
+    description: Private account authentication
+  - name: conversations
+    description: Private user-owned conversations
+paths:
+  # فحص أن الخادم يعمل.
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+  # هل مفتاح النموذج اللغوي مضبوط في الخادم؟ (يعيد true/false فقط، لا يكشف المفتاح).
+  /advisor/status:
+    get:
+      operationId: getAdvisorStatus
+      tags: [advisor]
+      summary: Check whether the advisor is configured
+      responses:
+        "200":
+          description: Configuration status
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AdvisorStatus"
+  # مسار قديم معطّل (يرد 410)؛ الدردشة الآن عبر المحادثات بعد تسجيل الدخول.
+  /chat:
+    post:
+      operationId: sendChatMessage
+      tags: [advisor]
+      deprecated: true
+      summary: Deprecated legacy endpoint; private chat requires a session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChatInput"
+      responses:
+        "200":
+          description: Grounded advisor reply
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ChatReply"
+        "400":
+          description: Invalid input
+        "502":
+          description: Upstream request failed
+        "410":
+          description: Use the authenticated conversations API
+  # إنشاء حساب جديد (بريد + جوال + كلمة مرور) وتسجيل الدخول مباشرة.
+  /auth/signup:
+    post:
+      operationId: signUp
+      tags: [auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SignUpInput"
+      responses:
+        "201":
+          description: Account created and signed in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "400":
+          description: Invalid email, phone, or password
+        "409":
+          description: Email or phone already registered
+        "429":
+          description: Authentication rate limit exceeded
+  # تسجيل الدخول؛ ينشئ جلسة ويضعها في كوكي.
+  /auth/login:
+    post:
+      operationId: logIn
+      tags: [auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginInput"
+      responses:
+        "200":
+          description: Signed in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "400":
+          description: Invalid input
+        "401":
+          description: Invalid credentials
+        "429":
+          description: Authentication rate limit exceeded
+  # تسجيل الخروج وإلغاء الجلسة.
+  /auth/logout:
+    post:
+      operationId: logOut
+      tags: [auth]
+      responses:
+        "200":
+          description: Session revoked
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LogoutResponse"
+  # بيانات المستخدم الحالي (للتأكد أنه ما زال مسجّلًا).
+  /auth/me:
+    get:
+      operationId: getCurrentUser
+      tags: [auth]
+      responses:
+        "200":
+          description: Current authenticated user
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "401":
+          description: Unauthorized
+  # عرض محادثات المستخدم (GET) أو إنشاء محادثة فارغة (POST).
+  /conversations:
+    get:
+      operationId: listConversations
+      tags: [conversations]
+      responses:
+        "200":
+          description: Current user's conversations
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Conversation"
+        "401":
+          description: Unauthorized
+    post:
+      operationId: createConversation
+      tags: [conversations]
+      responses:
+        "201":
+          description: Empty conversation created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Conversation"
+        "401":
+          description: Unauthorized
+  # تعديل عنوان محادثة (PATCH) أو حذفها (DELETE).
+  /conversations/{id}:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    patch:
+      operationId: updateConversation
+      tags: [conversations]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ConversationUpdate"
+      responses:
+        "200":
+          description: Updated conversation
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Conversation"
+        "404":
+          description: Conversation not found
+        "401":
+          description: Unauthorized
+    delete:
+      operationId: deleteConversation
+      tags: [conversations]
+      responses:
+        "204":
+          description: Conversation deleted
+        "404":
+          description: Conversation not found
+        "401":
+          description: Unauthorized
+  # إرسال سؤال في محادثة: يحفظه، يبحث في المعرفة (RAG)، يطلب رد النموذج اللغوي ويحفظه.
+  /conversations/{id}/messages:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    post:
+      operationId: sendConversationMessage
+      tags: [conversations]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MessageInput"
+      responses:
+        "200":
+          description: Conversation after user and assistant messages are persisted
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Conversation"
+        "502":
+          description: Assistant failed; user message was persisted
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "409":
+          description: Request is already in progress or the idempotency key conflicts
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "404":
+          description: Conversation not found
+        "401":
+          description: Unauthorized
+  # مثل messages لكن الرد يُبث سطرًا سطرًا (NDJSON) أثناء كتابته.
+  /conversations/{id}/messages/stream:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    post:
+      operationId: streamConversationMessage
+      tags: [conversations]
+      summary: Send a message and stream the reply
+      description: >
+        Streams newline-delimited JSON events: `{"type":"delta","text":...}` for each
+        piece of the reply, then either `{"type":"done","conversation":...}` once the
+        reply is saved or `{"type":"error","code":...,"error":...}` if generation fails
+        (the user message stays saved and can be retried).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MessageInput"
+      responses:
+        "200":
+          description: Stream of reply events
+          content:
+            application/x-ndjson:
+              schema:
+                type: string
+        "409":
+          description: Request is already in progress or the idempotency key conflicts
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "404":
+          description: Conversation not found
+        "401":
+          description: Unauthorized
+  # إعادة توليد الرد لسؤال فشل رده سابقًا.
+  /conversations/{id}/retry:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    post:
+      operationId: retryConversationMessage
+      tags: [conversations]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/RetryMessageInput"
+      responses:
+        "200":
+          description: Conversation after retrying the latest unanswered user message
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Conversation"
+        "400":
+          description: Message is not the latest unanswered user message
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "409":
+          description: Retry is already in progress
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "404":
+          description: Conversation or message not found
+        "502":
+          description: Assistant failed; user message remains persisted
+        "401":
+          description: Unauthorized
+  # مثل retry لكن الرد يُبث بنفس أحداث messages/stream.
+  /conversations/{id}/retry/stream:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    post:
+      operationId: streamRetryConversationMessage
+      tags: [conversations]
+      summary: Retry the latest unanswered message and stream the reply
+      description: >
+        Same events as `/conversations/{id}/messages/stream`. If the message was
+        already answered, the stream contains a single `done` event.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/RetryMessageInput"
+      responses:
+        "200":
+          description: Stream of reply events
+          content:
+            application/x-ndjson:
+              schema:
+                type: string
+        "400":
+          description: Message is not the latest unanswered user message
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "404":
+          description: Conversation or message not found
+        "401":
+          description: Unauthorized
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+    AdvisorStatus:
+      type: object
+      required: [configured]
+      properties:
+        configured:
+          type: boolean
+    ChatInput:
+      type: object
+      required: [message]
+      properties:
+        message:
+          type: string
+          minLength: 1
+          maxLength: 12000
+    KnowledgeSource:
+      type: object
+      required: [title, category]
+      properties:
+        title:
+          type: string
+        category:
+          type: string
+        excerpt:
+          type: string
+          description: Short passage from the retrieved text (absent on older replies)
+    ChatReply:
+      type: object
+      required: [reply, sources]
+      properties:
+        reply:
+          type: string
+        sources:
+          type: array
+          items:
+            $ref: "#/components/schemas/KnowledgeSource"
+    Error:
+      type: object
+      required: [code, error]
+      properties:
+        code:
+          type: string
+          enum: [DUPLICATE_EMAIL, DUPLICATE_PHONE, INVALID_EMAIL, INVALID_PHONE, WEAK_PASSWORD, INVALID_CREDENTIALS, UNAUTHORIZED, FORBIDDEN, RATE_LIMIT, INVALID_INPUT, NOT_FOUND, IN_PROGRESS, IDEMPOTENCY_CONFLICT, UPSTREAM_ERROR, KEY_MISSING, KEY_INVALID]
+        error:
+          type: string
+    User:
+      type: object
+      required: [id, email, phone]
+      properties:
+        id: { type: string, format: uuid }
+        email: { type: string, format: email }
+        phone: { type: string }
+    AuthResponse:
+      type: object
+      required: [user]
+      properties:
+        user:
+          $ref: "#/components/schemas/User"
+    SignUpInput:
+      type: object
+      required: [email, phone, password]
+      properties:
+        email: { type: string, format: email, maxLength: 320 }
+        phone: { type: string, minLength: 8, maxLength: 20 }
+        password: { type: string, minLength: 12 }
+    LoginInput:
+      type: object
+      required: [email, password]
+      properties:
+        email: { type: string, format: email, maxLength: 320 }
+        password: { type: string, minLength: 1 }
+    LogoutResponse:
+      type: object
+      required: [ok]
+      properties:
+        ok: { type: boolean, enum: [true] }
+    ConversationUpdate:
+      type: object
+      required: [title]
+      properties:
+        title: { type: string, maxLength: 80 }
+    MessageInput:
+      type: object
+      required: [message]
+      properties:
+        message: { type: string, minLength: 1, maxLength: 12000 }
+        clientMessageId: { type: string, format: uuid }
+    RetryMessageInput:
+      type: object
+      required: [messageId]
+      properties:
+        messageId: { type: string, format: uuid }
+    Conversation:
+      type: object
+      required: [id, title, createdAt, updatedAt, messages]
+      properties:
+        id: { type: string, format: uuid }
+        title: { type: string }
+        createdAt: { type: number }
+        updatedAt: { type: number }
+        messages:
+          type: array
+          items:
+            $ref: "#/components/schemas/Message"
+    Message:
+      type: object
+      required: [id, role, content, createdAt]
+      properties:
+        id: { type: string, format: uuid }
+        role: { type: string, enum: [user, assistant] }
+        content: { type: string }
+        createdAt: { type: number }
+        sources:
+          type: array
+          items:
+            $ref: "#/components/schemas/KnowledgeSource"
+

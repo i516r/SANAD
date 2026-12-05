@@ -1,0 +1,14 @@
+# ملفات لا تدخل صورة Docker: الأسرار، والمكتبات المثبتة محليًا، والمخرجات المؤقتة.
+.env
+.git
+.venv
+.config
+_old
+**/node_modules
+**/dist
+**/__pycache__
+**/*.tsbuildinfo
+artifacts/api-server/python/.rag_index
+test-results
+playwright-report
+screenshots

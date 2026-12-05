@@ -1,0 +1,34 @@
+# تشغيل المشروع كاملًا بأمر واحد: docker compose up --build
+# ثم افتح http://localhost:8080
+# ضع مفتاح النموذج اللغوي في ملف .env بجانب هذا الملف: LLM_API_KEY=...
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: sanad
+      POSTGRES_PASSWORD: sanad_local_only
+      POSTGRES_DB: sanad
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sanad -d sanad"]
+      interval: 5s
+      retries: 10
+
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DATABASE_URL: postgresql://sanad:sanad_local_only@db:5432/sanad
+      LLM_API_KEY: ${LLM_API_KEY:-}
+    volumes:
+      # نموذج التضمين وفهرس البحث يبقيان بين التشغيلات.
+      - app-data:/data
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db-data:
+  app-data:

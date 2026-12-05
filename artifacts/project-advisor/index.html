@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- الصفحة الوحيدة للموقع (SPA): React يبني كل الواجهة داخل <div id="root">. -->
+<html lang="en">
+  <head>
+    <!-- الترميز وتهيئة العرض للجوال، ثم العنوان وبيانات المشاركة في الشبكات الاجتماعية. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SANAD | Project Management Advisor</title>
+    <meta name="description" content="SANAD: your bilingual project-management advisor for methodology, planning, risks, and practical project documents." />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta property="og:title" content="SANAD | Project Management Advisor" />
+    <meta property="og:description" content="Explore grounded project management advice with SANAD in Arabic and English." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SANAD | Project Management Advisor" />
+    <meta name="twitter:description" content="Explore grounded project management advice with SANAD in Arabic and English." />
+    <!-- أيقونة الموقع. %BASE_URL% يستبدلها Vite بالمسار الأساسي للموقع. -->
+    <link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="%BASE_URL%favicon-192.png" />
+    <!-- تطبيق الوضع الفاتح قبل تحميل React لتجنّب وميض الألوان عند فتح الصفحة. -->
+    <script>try { if (localStorage.getItem('project-advisor-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  </head>
+  <body>
+    <!-- هنا يُرسم التطبيق، وmain.tsx هو نقطة البداية. -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

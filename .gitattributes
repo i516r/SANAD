@@ -1,0 +1,8 @@
+# Store text files with LF in the repository; Windows batch files keep CRLF.
+* text=auto
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.jpg binary
+*.png binary
+*.faiss binary
+*.pkl binary

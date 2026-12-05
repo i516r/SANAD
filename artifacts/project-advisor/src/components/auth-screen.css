@@ -1,0 +1,186 @@
+/* تستخدم شاشة الدخول والتسجيل متغيرات خاصة بها للموازنة بين لوحة التعريف
+   والنموذج مع الحفاظ على تباين واضح للحقول. */
+.auth-screen {
+  --auth-bg: #000000;
+  --auth-panel: #151416;
+  --auth-input: #1e1b1e;
+  --auth-line: #303234;
+  --auth-muted: #9a9da1;
+  --auth-red: #3d7fe0;
+  min-height: 100dvh;
+  background: var(--auth-bg);
+  color: #f4f4f6;
+  font-family: 'DM Sans', 'IBM Plex Sans Arabic', sans-serif;
+}
+.auth-screen[lang="ar"] { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+.auth-screen * { box-sizing: border-box; }
+.auth-screen__shell { max-width: 1800px; min-height: 100dvh; margin: auto; display: flex; flex-direction: column; }
+.auth-screen__header { height: 105px; flex: none; display: flex; align-items: center; justify-content: space-between; padding-inline: clamp(26px, 5.2vw, 96px); border-bottom: 1px solid #292629; }
+.auth-screen__brand { display: flex; align-items: center; gap: 17px; }
+.auth-screen__brand .sanad-mark { width: 38px; height: 38px; }
+.auth-screen__brand .sanad-wordmark { font-size: 26px; }
+.auth-screen__brand-sub { padding-inline-start: 17px; border-inline-start: 1px solid #404347; color: #a1a5a9; font: 600 10px/1.5 'DM Sans', sans-serif; letter-spacing: .12em; white-space: nowrap; }
+.auth-screen__brand-separator { padding-inline: 5px; color: var(--auth-red); }
+.auth-screen__language { display: flex; align-items: center; gap: 11px; padding: 6px; border: 1px solid #313338; border-radius: 9px; background: #171416; }
+.auth-screen__language button { min-width: 39px; padding: 6px 8px; border: 0; border-radius: 5px; background: transparent; color: #a1a5a9; font: 700 11px 'DM Sans', 'IBM Plex Sans Arabic', sans-serif; }
+.auth-screen__language button.is-active { background: #1f324c; color: #f4f4f6; }
+.auth-screen__language > span { width: 1px; height: 13px; background: #41474f; }
+.auth-screen__layout { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(430px, .9fr); }
+/* تفصل المقدمة التعريفية عن نموذج الحساب على الشاشات الواسعة. تتكيف الحدود
+   والحشوات المنطقية مع RTL، بينما تظل قيم الحقول LTR في المكوّن. */
+.auth-screen__editorial { position: relative; isolation: isolate; min-height: 690px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; padding: 46px clamp(36px, 7vw, 130px) 46px clamp(26px, 5.2vw, 96px); border-inline-end: 1px solid #292629; }
+.auth-screen__editorial::before { content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 66% at 11% 66%, rgba(18,70,139,.16), transparent 75%), linear-gradient(135deg, transparent 56%, rgba(1,75,170,.035) 100%); }
+.auth-screen__editorial::after { content: ''; position: absolute; z-index: -1; inset-block: 5% 9%; inset-inline-end: 8%; width: 1px; background: linear-gradient(transparent, #282f39 40%, transparent); transform: rotate(20deg); transform-origin: center; pointer-events: none; }
+.auth-screen__edition { display: flex; align-items: center; gap: 13px; color: #7d8185; font: 600 10px 'DM Sans', sans-serif; letter-spacing: .16em; direction: ltr; width: fit-content; }
+.auth-screen__edition-line { width: 31px; height: 1px; background: var(--auth-red); }
+.auth-screen__edition > span:not(.auth-screen__edition-line) { color: #505a6a; }
+.auth-screen__hero { max-width: 720px; margin-block: 55px 75px; }
+.auth-screen__eyebrow, .auth-screen__kicker { display: flex; align-items: center; gap: 11px; color: #589bf1; font-size: 10px; font-weight: 700; letter-spacing: .17em; }
+.auth-screen__red-square { width: 6px; height: 6px; flex: none; background: var(--auth-red); transform: rotate(45deg); }
+.auth-screen__hero h1 { margin: 25px 0 24px; font: 600 clamp(54px, 5.7vw, 106px)/.99 'Outfit', 'IBM Plex Sans Arabic', sans-serif; letter-spacing: -.067em; }
+.auth-screen[lang="ar"] .auth-screen__hero h1 { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: clamp(50px, 5.1vw, 88px); line-height: 1.2; letter-spacing: -.055em; }
+.auth-screen__hero h1 em { color: var(--auth-red); font-style: normal; }
+.auth-screen__hero > p { max-width: 460px; margin: 0; color: #adb0b6; font-size: 16px; line-height: 1.8; }
+.auth-screen__principles { max-width: 480px; margin-top: 62px; border-top: 1px solid #313b47; }
+.auth-screen__principles > div { display: flex; align-items: center; gap: 18px; min-height: 57px; border-bottom: 1px solid #313b47; color: #dcd8d5; font-size: 13px; }
+.auth-screen__principles > div span { color: #4f91e9; font: 600 11px 'DM Sans', sans-serif; }
+.auth-screen__principles svg { margin-inline-start: auto; color: #6b7684; }
+.auth-screen__editorial-foot { display: flex; align-items: center; gap: 14px; }
+.auth-screen__foot-icon { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #304054; border-radius: 10px; background: #1b2028; color: #4f95f1; }
+.auth-screen__editorial-foot strong, .auth-screen__editorial-foot span { display: block; }
+.auth-screen__editorial-foot strong { color: #eae5e2; font-size: 10px; letter-spacing: .12em; }
+.auth-screen__editorial-foot span { margin-top: 4px; color: #8a8e95; font-size: 11px; }
+.auth-screen__form-region { display: flex; flex-direction: column; min-width: 0; padding: 46px clamp(28px, 5.2vw, 92px) 33px; background: var(--auth-panel); }
+.auth-screen__form-top { display: flex; align-items: center; justify-content: space-between; color: #7a7e85; }
+.auth-screen__section-index { font: 600 10px 'DM Sans', sans-serif; letter-spacing: .14em; }
+.auth-screen__section-index span { color: #2e73cc; padding-inline: 6px; }
+.auth-screen__form-top svg { color: #88929f; }
+.auth-screen__form-body { width: min(100%, 475px); margin: auto; padding-block: 55px; }
+.auth-screen__form-body h2 { margin: 14px 0 9px; font: 600 clamp(32px, 3.1vw, 45px)/1.12 'Outfit', 'IBM Plex Sans Arabic', sans-serif; letter-spacing: -.045em; }
+.auth-screen[lang="ar"] .auth-screen__form-body h2 { font-family: 'IBM Plex Sans Arabic', sans-serif; letter-spacing: -.035em; }
+.auth-screen__form-description { max-width: 390px; margin: 0; color: #a0a4a9; font-size: 13px; line-height: 1.75; }
+.auth-screen__form { display: grid; gap: 18px; margin-top: 36px; }
+/* تتشارك الشاشتان تنسيقات التحقق وإظهار كلمة المرور ومقياس القوة؛ ولا يظهر
+   الهاتف وإرشاد سياسة كلمة المرور إلا عند التسجيل. */
+.auth-screen__field { display: flex; flex-direction: column; gap: 8px; }
+.auth-screen__field label { color: #e4e0dd; font-size: 12px; font-weight: 600; }
+.auth-screen__field input { width: 100%; height: 47px; padding: 0 15px; border: 1px solid #3b4148; border-radius: 9px; outline: 0; background: var(--auth-input); color: #f4f4f6; font-size: 13px; text-align: left; transition: border-color .18s, background .18s; }
+.auth-screen__field input::placeholder { color: #797c81; opacity: 1; }
+.auth-screen__field input:focus { border-color: #014baa; background: #1c1f23; box-shadow: 0 0 0 3px rgba(1,75,170,.12); }
+.auth-screen__field input[aria-invalid="true"] { border-color: #e88f68; }
+.auth-screen__field-hint { color: #858990; font-size: 10px; line-height: 1.5; }
+.auth-screen__field-error { color: #f0a383; font-size: 12px; font-weight: 700; line-height: 1.5; }
+.auth-screen__password-wrap { position: relative; }
+.auth-screen__password-wrap input { padding-inline-end: 48px; }
+/* حقول كلمة المرور والرمز اتجاهها ltr حتى في العربية، وزر الإظهار يقع يسارًا؛ فتُعكس الحشوة ويُحاذى النص التوضيحي يمينًا. */
+[dir="rtl"] .auth-screen__password-wrap input { padding-inline: 48px 15px; }
+[dir="rtl"] .auth-screen__password-wrap input:placeholder-shown { text-align: right; }
+.auth-screen__reveal { position: absolute; inset-block: 0; inset-inline-end: 4px; width: 42px; display: grid; place-items: center; border: 0; background: transparent; color: #9fa3a9; }
+.auth-screen__reveal:hover { color: #f4f4f6; }
+.auth-screen__strength { display: flex; align-items: center; gap: 12px; margin-top: 2px; color: #9fa3a9; font-size: 10px; }
+.auth-screen__strength-bars { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+.auth-screen__strength-bars span { height: 3px; border-radius: 5px; background: #3f464e; }
+.auth-screen__strength-bars span.is-filled { background: #014baa; }
+.auth-screen__strength-bars span.level-3 { background: #e88f68; }
+.auth-screen__strength-bars span.level-4 { background: #b8bd9a; }
+.auth-screen__server-error { padding: 12px 14px; border: 1px solid #3e669a; border-radius: 8px; background: #1c2430; color: #a0c9ff; font-size: 12px; line-height: 1.6; }
+/* استعادة كلمة المرور: رابط «نسيت كلمة المرور»، إشعار إرسال الرمز/نجاح التحديث،
+   وحقل الرمز المتباعد الأرقام، وأزرار نصية (بريد آخر، إعادة الإرسال). */
+.auth-screen__forgot { align-self: flex-end; padding: 2px; color: #68a3f1; font-size: 11px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.auth-screen__forgot:hover { color: #9ac6ff; }
+.auth-screen__forgot[aria-disabled="true"] { opacity: .6; pointer-events: none; }
+.auth-screen__notice { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px 14px; border: 1px solid #303234; border-inline-start: 3px solid var(--auth-red); border-radius: 8px; background: #17191d; color: #c9ccd1; font-size: 12px; line-height: 1.7; }
+.auth-screen__notice strong { color: #f4f4f6; font-weight: 600; overflow-wrap: anywhere; }
+.auth-screen__text-button { padding: 2px; border: 0; background: transparent; color: #68a3f1; font-size: 11px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.auth-screen__text-button:hover:not(:disabled) { color: #9ac6ff; }
+.auth-screen__text-button:disabled { opacity: .6; cursor: wait; }
+.auth-screen__resend { justify-self: center; margin-top: -4px; }
+.auth-screen__field input.auth-screen__code { font: 600 18px Consolas, 'Courier New', monospace; letter-spacing: .4em; }
+.auth-screen__field input.auth-screen__code::placeholder { font: 400 13px 'DM Sans', 'IBM Plex Sans Arabic', sans-serif; letter-spacing: 0; }
+.auth-screen[dir="rtl"] .auth-screen__field input.auth-screen__code::placeholder { text-align: right; direction: rtl; }
+.auth-screen[lang="ar"] .auth-screen__brand-sub, .auth-screen[lang="ar"] .auth-screen__section-index { font-family: 'IBM Plex Sans Arabic', sans-serif; letter-spacing: 0; }
+.auth-screen[lang="ar"] .auth-screen__section-index { font-size: 11px; }
+.auth-screen__language button { white-space: nowrap; }
+html[data-theme="light"] .auth-screen__notice { border-color: #e1d9d4; border-inline-start-color: #014baa; background: #f6f3f0; color: #43474e; }
+html[data-theme="light"] .auth-screen__notice strong { color: #141719; }
+html[data-theme="light"] .auth-screen__forgot, html[data-theme="light"] .auth-screen__text-button { color: #013d8c; }
+html[data-theme="light"] .auth-screen__forgot:hover, html[data-theme="light"] .auth-screen__text-button:hover:not(:disabled) { color: #012e6b; }
+.auth-screen__submit { width: 100%; min-height: 50px; display: flex; justify-content: space-between; align-items: center; margin-top: 7px; padding: 0 18px; border: 1px solid var(--auth-red); border-radius: 9px; background: var(--auth-red); color: #f3f6fb; font-size: 13px; font-weight: 700; transition: background .18s, transform .18s; }
+.auth-screen__submit:hover:not(:disabled) { background: #1a5fc4; transform: translateY(-2px); }
+.auth-screen__submit:active:not(:disabled) { transform: translateY(0); }
+.auth-screen__submit:disabled { opacity: .68; cursor: wait; }
+.auth-screen[dir="rtl"] .auth-screen__submit svg { transform: scaleX(-1); }
+.auth-screen__switch { margin-top: 24px; color: #9ba0a6; font-size: 12px; text-align: center; }
+.auth-screen__switch a { padding: 3px; color: #68a3f1; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.auth-screen__switch a:hover { color: #9ac6ff; }
+.auth-screen__switch a[aria-disabled="true"] { opacity: .6; pointer-events: none; }
+.auth-screen__form-foot { display: flex; justify-content: space-between; gap: 16px; color: #767a7f; font: 10px 'DM Sans', 'IBM Plex Sans Arabic', sans-serif; }
+.auth-screen__form-foot span:first-child { white-space: nowrap; }
+.auth-screen button:focus-visible, .auth-screen input:focus-visible { outline: 2px solid #5499f3; outline-offset: 3px; }
+/* المظهر النهاري لشاشة الدخول؛ يتبع التفضيل المحفوظ من مساحة العمل. */
+html[data-theme="light"] .auth-screen { --auth-red: #014baa; --auth-bg: #f8f3f0; --auth-panel: #f1e9e4; --auth-input: #ffffff; --auth-line: #e6deda; --auth-muted: #5a5e64; color: #141719; }
+html[data-theme="light"] .auth-screen__header, html[data-theme="light"] .auth-screen__editorial { border-color: #eae4e1; }
+html[data-theme="light"] .auth-screen__brand-sub { border-inline-start-color: #e1d9d4; color: #5a5e64; }
+html[data-theme="light"] .auth-screen__language { border-color: #e1d9d4; background: #f3f0ed; }
+html[data-theme="light"] .auth-screen__language button { color: #5a5e64; }
+html[data-theme="light"] .auth-screen__language button.is-active { background: #cbe0fb; color: #141719; }
+html[data-theme="light"] .auth-screen__language > span { background: #c9ced6; }
+html[data-theme="light"] .auth-screen__editorial::before { background: radial-gradient(ellipse 80% 66% at 11% 66%, rgba(1,75,170,.08), transparent 75%), linear-gradient(135deg, transparent 56%, rgba(1,75,170,.03) 100%); }
+html[data-theme="light"] .auth-screen__editorial::after { background: linear-gradient(transparent, #c7d8ef 40%, transparent); }
+html[data-theme="light"] .auth-screen__edition, html[data-theme="light"] .auth-screen__form-top, html[data-theme="light"] .auth-screen__form-foot { color: #767a7f; }
+html[data-theme="light"] .auth-screen__edition > span:not(.auth-screen__edition-line), html[data-theme="light"] .auth-screen__principles svg, html[data-theme="light"] .auth-screen__form-top svg { color: #8595aa; }
+html[data-theme="light"] .auth-screen__eyebrow, html[data-theme="light"] .auth-screen__kicker, html[data-theme="light"] .auth-screen__principles > div span, html[data-theme="light"] .auth-screen__section-index span { color: #013d8c; }
+html[data-theme="light"] .auth-screen__hero > p, html[data-theme="light"] .auth-screen__form-description { color: #53575b; }
+html[data-theme="light"] .auth-screen__principles, html[data-theme="light"] .auth-screen__principles > div { border-color: #cedaeb; }
+html[data-theme="light"] .auth-screen__principles > div { color: #25282b; }
+html[data-theme="light"] .auth-screen__foot-icon { border-color: #bcd3f2; background: #e7edf6; color: #013d8c; }
+html[data-theme="light"] .auth-screen__editorial-foot strong { color: #141719; }
+html[data-theme="light"] .auth-screen__editorial-foot span { color: #5a5e64; }
+html[data-theme="light"] .auth-screen__field label { color: #25282b; }
+html[data-theme="light"] .auth-screen__field input, html[data-theme="light"] .auth-screen__field .form-control { border-color: #e1d9d4; color: #141719; }
+html[data-theme="light"] .auth-screen__field input::placeholder { color: #93969b; }
+html[data-theme="light"] .auth-screen__field input:focus { border-color: #014baa; background: #fff; }
+html[data-theme="light"] .auth-screen__field input[aria-invalid="true"] { border-color: #c2562a; }
+html[data-theme="light"] .auth-screen__field-hint, html[data-theme="light"] .auth-screen__strength, html[data-theme="light"] .auth-screen__reveal, html[data-theme="light"] .auth-screen__switch { color: #5a5e64; }
+html[data-theme="light"] .auth-screen__reveal:hover { color: #141719; }
+html[data-theme="light"] .auth-screen__field-error { color: #a8431c; }
+html[data-theme="light"] .auth-screen__strength-bars span { background: #e8e1dc; }
+html[data-theme="light"] .auth-screen__strength-bars span.is-filled { background: #014baa; }
+html[data-theme="light"] .auth-screen__strength-bars span.level-3 { background: #e88f68; }
+html[data-theme="light"] .auth-screen__strength-bars span.level-4 { background: #8f9a5e; }
+html[data-theme="light"] .auth-screen__server-error { border-color: #accaf3; background: #f1f5fa; color: #114c99; }
+html[data-theme="light"] .auth-screen__switch a { color: #013d8c; }
+html[data-theme="light"] .auth-screen__switch a:hover { color: #012e6b; }
+@media (max-width: 1050px) {
+  .auth-screen__layout { grid-template-columns: minmax(0, .95fr) minmax(400px, 1fr); }
+  .auth-screen__editorial { padding-inline-end: 40px; }
+  .auth-screen__hero h1 { font-size: clamp(52px, 6vw, 72px); }
+  .auth-screen__principles { margin-top: 38px; }
+}
+@media (max-width: 767px) {
+  /* تحويل العمودين إلى تخطيط رأسي مدمج وإخفاء الزخارف التعريفية غير الضرورية
+     على الشاشات الصغيرة. */
+  .auth-screen__header { height: 75px; padding-inline: 22px; }
+  .auth-screen__brand .sanad-mark { width: 31px; height: 31px; }
+  .auth-screen__brand .sanad-wordmark { font-size: 22px; }
+  .auth-screen__brand-sub { display: none; }
+  .auth-screen__layout { display: flex; flex-direction: column; }
+  .auth-screen__editorial { min-height: 0; padding: 42px 25px 36px; border-inline-end: 0; border-bottom: 1px solid #2e3540; }
+  .auth-screen__edition, .auth-screen__principles, .auth-screen__editorial-foot { display: none; }
+  .auth-screen__hero { margin: 0; }
+  .auth-screen__hero h1 { margin: 15px 0 13px; font-size: clamp(46px, 11vw, 68px); }
+  .auth-screen[lang="ar"] .auth-screen__hero h1 { font-size: clamp(43px, 9vw, 62px); }
+  .auth-screen__hero > p { max-width: 540px; font-size: 13px; line-height: 1.7; }
+  .auth-screen__form-region { flex: 1; padding: 30px 25px 28px; }
+  .auth-screen__form-body { width: 100%; max-width: 480px; padding-block: 32px 50px; }
+  .auth-screen__form-foot { max-width: 480px; width: 100%; margin-inline: auto; }
+}
+@media (max-width: 420px) {
+  .auth-screen__editorial { padding-block: 33px 29px; }
+  .auth-screen__hero h1 { font-size: 45px; }
+  .auth-screen__form-region { padding-inline: 20px; }
+  .auth-screen__form-foot { flex-direction: column; gap: 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .auth-screen *, .auth-screen *::before, .auth-screen *::after { transition-duration: .01ms !important; }
+}

@@ -1,0 +1,202 @@
+=== Sydney Opera House | Construction and Infrastructure | Mixed | Australia | 1959-1973
+AR: دار أوبرا سيدني، تجاوز التكلفة، التصميم غير المكتمل، تغيير النطاق، مشاريع البناء الأيقونية
+S: The Sydney Opera House was estimated at about 7 million Australian dollars and four years. It was finished ten years late at about 102 million dollars. It is an architectural icon and a classic example of starting construction before the design is ready.
+H: The government pushed to start work in 1959 for political reasons while the roof shells had no engineering solution. Foundations had to be rebuilt once the roof design was solved years later. A new government withheld payments, the architect Jorn Utzon resigned in 1966, and the interiors were redesigned by others.
+C: Construction started before design and engineering were complete; First estimate made without a real design; Politically driven start date; Client changed requirements for the halls; Conflict between client and architect
+L: Do not start building what is not yet designed; Treat early estimates of unique projects as very uncertain; Keep sponsor, designer and builder aligned through governance; Project management failure and product success can coexist, so define success criteria early
+
+=== Berlin Brandenburg Airport | Construction and Infrastructure | Failure | Germany | 2006-2020
+AR: مطار برلين براندنبورغ، تأخير الافتتاح، نظام الحماية من الحريق، أوامر التغيير، ضعف الحوكمة
+S: Berlin's new airport was planned to open in 2011 and opened in October 2020. The cost grew from about 2 billion euros to more than 6 billion. The 2012 opening was cancelled less than four weeks before the date because the fire protection system did not work.
+H: The public owners decided to manage many separate contracts themselves instead of using a general contractor. The terminal was enlarged and changed many times during construction. The smoke extraction system was a unique design that failed tests, and inspectors later found tens of thousands of defects in cabling and other systems.
+C: Owner without the capability acted as general contractor; Hundreds of design changes during construction; Supervisory board dominated by politicians; Unproven fire safety design; Bad news hidden until just before opening
+L: Freeze the design before construction and control changes strictly; Match the delivery model to the owner's real capability; Put technical experts on the governing board; Test safety systems early and independently; Report status honestly
+
+=== Boston Central Artery Tunnel Big Dig | Construction and Infrastructure | Failure | United States | 1991-2007
+AR: مشروع بيغ ديغ بوسطن، نفق الطريق السريع، تجاوز الميزانية، مشاريع عملاقة، ضمان الجودة
+S: The Big Dig replaced an elevated highway through central Boston with tunnels. An early estimate of about 2.6 billion dollars became about 14.8 billion, and the project finished roughly nine years later than first planned. In 2006 a tunnel ceiling panel fell and killed a motorist.
+H: The work was done under a living city with old utilities and difficult soil. Scope grew through mitigation agreements with neighbours. The owner formed an integrated organisation with its management consultant, which weakened independent oversight. Leaks and the ceiling failure revealed quality problems.
+C: Early estimate excluded inflation and known scope; Underground conditions poorly known; Owner and consultant too close for effective oversight; Hundreds of mitigation commitments; Weak quality control on fixings
+L: Publish estimates with inflation and contingency included; Keep the owner's oversight independent from the delivery team; Invest in site investigation before fixing the budget; Track stakeholder commitments as scope; Quality failures after handover damage the whole project legacy
+
+=== Burj Khalifa | Construction and Infrastructure | Success | United Arab Emirates | 2004-2010
+AR: برج خليفة، ناطحات السحاب، المسار السريع، إدارة مواقع البناء الكبيرة، دبي
+S: Burj Khalifa in Dubai, at 828 metres, became the world's tallest building. It was built in about six years for roughly 1.5 billion dollars, with design continuing while construction went ahead.
+H: The buttressed core design reduced wind forces and was tested extensively in wind tunnels. Concrete was pumped to about 600 metres, a record, and poured at night to manage heat. Floors rose at about one every three days at peak, with more than 10,000 workers on site. The final height was increased during the project and the opening moved from 2008 to January 2010.
+C: Strong and consistent client vision; Experienced international contractor joint venture; Repetitive floor cycle with self-climbing formwork; Early testing of structure and materials; Logistics planned in detail for people and materials
+L: Fast-track delivery needs an experienced team and early testing; Repetition creates learning and speed; Vertical logistics is a critical path activity in towers; Scope increase during delivery costs time even on successful projects
+
+=== Empire State Building | Construction and Infrastructure | Success | United States | 1930-1931
+AR: مبنى إمباير ستيت، سرعة الإنجاز، التخطيط المسبق، التصميم القابل للتنفيذ، جدولة البناء
+S: The Empire State Building, 102 floors, was built in about 13 months and finished ahead of schedule and under budget. At peak the frame rose more than four floors per week.
+H: The architects designed the building around what could be built fast: standard parts, simple repetition and a design fitted to the site and the deadline. The contractor planned deliveries to the minute because there was no storage space, and used temporary railways and hoists on each floor.
+C: Design made for speed of construction; Experienced builder involved from the start; Detailed logistics and just-in-time deliveries; Repetition of floors; Clear single goal and deadline
+L: Involve the builder in design decisions early; Plan slowly and thoroughly, then build fast; Standardise and repeat; Logistics planning is as important as the schedule itself
+
+=== Scottish Parliament Building | Construction and Infrastructure | Failure | United Kingdom | 1997-2004
+AR: مبنى البرلمان الاسكتلندي، تقدير أولي غير واقعي، تغيير المتطلبات، عقود إدارة التشييد
+S: The Scottish Parliament building was first announced at about 40 million pounds. It opened three years late at about 414 million pounds.
+H: The first figure was given before a site or design existed. The required floor area almost doubled, the design was complex, and the architect died during the project. A construction management contract was chosen for speed, leaving most risk with the client, and work packages were let before design was complete. A public inquiry followed.
+C: Budget announced before the brief existed; Brief grew substantially; Contract type left cost risk with an inexperienced client; Design unfinished when packages were tendered; Political deadline pressure
+L: Never announce a budget before requirements and design are understood; Choose a procurement route the client can manage; Control the brief through one accountable owner; Speed chosen over certainty usually delivers neither
+
+=== Channel Tunnel | Construction and Infrastructure | Mixed | United Kingdom and France | 1988-1994
+AR: نفق المانش، تمويل خاص، تجاوز التكلفة، توقعات الطلب، مشاريع عابرة للحدود
+S: The 50 kilometre rail tunnel between Britain and France was a great engineering success, opened in 1994 about a year late. Construction cost was about 80 percent over the forecast, and traffic revenue was far below predictions, so the owner Eurotunnel was financially restructured several times.
+H: The project was privately financed by banks and shareholders. Safety authorities added requirements during construction, and the contractors and the owner were in constant dispute. Low-cost airlines and ferries competed harder than expected.
+C: Changes in safety requirements during construction; Contract structure that put owner and contractors in conflict; Optimistic traffic and revenue forecasts; Financing cost on a long project
+L: Technical success does not guarantee business success; Test demand forecasts against competitor reactions; Agree regulatory requirements before fixing price; Align contractor incentives with the owner's outcome
+
+=== Healthcare.gov Launch | Information Technology and Software | Mixed | United States | 2010-2013
+AR: موقع هيلث كير، فشل الإطلاق، تعدد المقاولين، اختبار الأداء، فريق الإنقاذ
+S: The US health insurance marketplace website launched on 1 October 2013 and failed under load. Only a handful of people could enrol on the first day. A rescue team stabilised the site within about two months and millions enrolled later.
+H: About 55 contractors built parts of the system with no single integrator in charge. Requirements kept changing until shortly before launch, end-to-end testing began only two weeks before the date, and the date was fixed by law. A small team of experienced engineers was then brought in, set up a war room, added monitoring and fixed problems by priority.
+C: No single accountable technical lead or integrator; Late and changing requirements; Almost no end-to-end or load testing; Fixed date with full scope; Bad news did not reach decision makers
+L: One person must own the whole system; If the date is fixed, reduce scope; Test end to end early and under load; A small empowered team with clear priorities can rescue a project; Monitoring is required before launch, not after
+
+=== FBI Virtual Case File | Information Technology and Software | Failure | United States | 2000-2005
+AR: مكتب التحقيقات الفيدرالي، ملف القضايا الافتراضي، تغيّر المتطلبات، إلغاء المشروع، عقود البرمجيات
+S: The FBI's Virtual Case File was meant to replace paper-based case management. After about 170 million dollars and five years, the software was abandoned as unusable.
+H: Requirements ran to hundreds of pages and kept changing after the September 2001 attacks. The FBI had several chief information officers and project managers in a few years and lacked an enterprise architecture. The contract was cost-plus with weak milestones. The successor system, Sentinel, also struggled until it was moved in-house with an agile approach.
+C: Unstable and over-detailed requirements; High turnover of project leadership; No architecture to guide design; Contract without clear acceptance criteria; Big-bang delivery plan
+L: Deliver in small usable increments; Keep leadership stable; Define architecture and acceptance criteria before building; Customers need technical capability to manage vendors
+
+=== Queensland Health Payroll System | Information Technology and Software | Failure | Australia | 2007-2010
+AR: نظام رواتب صحة كوينزلاند، فشل نظام الرواتب، اختبار غير كاف، إدارة الموردين
+S: A new payroll system for about 78,000 Queensland Health staff went live in March 2010. Thousands of staff were paid wrongly or not at all. The contract was worth a few million dollars, but the total cost of fixing and operating the system was estimated at about 1.2 billion Australian dollars.
+H: The scope was never properly defined for a workforce with thousands of pay rule combinations. Testing found many serious defects, but the definitions of severity were changed so that go-live could proceed. There was no parallel run and no fallback. A commission of inquiry called it one of the worst public administration failures in Australia.
+C: Requirements not understood or agreed; Go-live criteria relaxed to meet the date; No parallel run or rollback plan; Weak governance and unclear roles; Complexity of pay rules underestimated
+L: Never weaken exit criteria to hit a date; Run payroll systems in parallel before cutover; Simplify business rules before automating; Have a tested fallback; Payroll errors damage trust immediately
+
+=== Lidl eLWIS SAP Programme | Information Technology and Software | Failure | Germany | 2011-2018
+AR: ليدل، مشروع ساب، التخصيص المفرط، تغيير العمليات، إلغاء نظام ERP
+S: The retailer Lidl spent seven years and a reported 500 million euros on a new SAP-based merchandise system and then cancelled it, returning to its in-house system.
+H: Lidl values inventory at purchase prices, while the standard software uses retail prices. Lidl chose to modify the software rather than change its process. The many modifications made the system complex, slow and expensive to maintain. Leadership changes during the programme removed its sponsors.
+C: Software customised to fit old processes; Unwillingness to change a core business practice; Long programme without early business value; Loss of executive sponsors
+L: Decide early whether to change the process or the software; Heavy customisation destroys the benefit of standard software; Deliver value in stages; Stopping a failing project is a legitimate decision
+
+=== Netflix Migration to the Cloud | Information Technology and Software | Success | United States | 2008-2016
+AR: نتفليكس، الترحيل إلى السحابة، الخدمات المصغرة، الترحيل التدريجي، موثوقية الأنظمة
+S: After a database failure in 2008 stopped DVD shipments for three days, Netflix decided to move from its own data centres to the public cloud. The migration took about seven years and finished in 2016.
+H: Netflix did not copy its systems as they were. It rebuilt them as many small services, moved the least critical ones first and customer-facing ones later, and ran old and new in parallel. It created tools that deliberately break parts of the live system to prove it can survive failures.
+C: Clear reason and executive commitment; Incremental migration by service; Re-architecture instead of lift and shift; Culture of testing failure in production; Patience with a long timeline
+L: Migrate in increments and start with low-risk parts; Use a migration to remove weaknesses, not to copy them; Design for failure and test it; Large technical change is a multi-year programme
+
+=== NHS National Programme for IT | Healthcare | Failure | United Kingdom | 2002-2011
+AR: البرنامج الوطني لتقنية المعلومات الصحية، السجلات الطبية الإلكترونية، مشاركة الأطباء، مشروع حكومي ضخم
+S: The National Programme for IT aimed to give England a single electronic patient record system. It was dismantled in 2011 after costs of roughly 10 billion pounds, having delivered only part of what was planned.
+H: The programme was launched quickly from the centre, with large regional contracts awarded to a few suppliers at speed. Doctors and hospitals were hardly consulted and had different needs. Several suppliers withdrew or were dismissed, and the core record systems arrived years late or not at all. Some parts, such as the network and image systems, did succeed.
+C: Top-down design with little clinician involvement; One solution imposed on very different hospitals; Contracts signed before requirements were understood; Scale and speed beyond management capacity; Suppliers unable to deliver
+L: Engage the end users, especially clinicians, from the start; Prefer standards and interoperability over a single system; Pilot before national rollout; Break mega programmes into independently valuable projects
+
+=== Kaiser Permanente HealthConnect | Healthcare | Success | United States | 2003-2010
+AR: كايزر بيرماننت، السجل الصحي الإلكتروني، قيادة الأطباء، التدريب، الطرح المرحلي
+S: Kaiser Permanente deployed an electronic health record across its hospitals and clinics for about 9 million members, at a cost of about 4 billion dollars. It became one of the largest successful private deployments.
+H: An earlier in-house attempt was stopped. Kaiser then chose a commercial product, standardised it across regions, and rolled it out region by region. Physicians led the configuration and each site received heavy training and on-site support at go-live.
+C: Physician leadership of design decisions; Proven commercial product; Phased rollout by region with lessons applied; Large budget for training and support; Integrated organisation with aligned incentives
+L: Clinical systems succeed when clinicians own them; Budget as much for people change as for software; Roll out in waves; Be willing to stop an approach that is not working
+
+=== Theranos | Healthcare | Failure | United States | 2003-2018
+AR: ثيرانوس، الاحتيال، ادعاءات غير مثبتة، حوكمة ضعيفة، التحقق العلمي
+S: Theranos claimed it could run hundreds of blood tests from a few drops of blood. It reached a valuation of about 9 billion dollars before reporting revealed the technology did not work. The company was dissolved and its leaders were convicted of fraud.
+H: The company operated in extreme secrecy, separated teams so nobody saw the whole picture, and silenced employees who raised concerns. Its board had famous names but no diagnostics experts. Patient tests were run on modified commercial machines while investors and partners were told otherwise.
+C: Claims never independently validated; Culture of secrecy and fear; Board without domain expertise; Partners and investors who did not verify; Pressure to show progress
+L: Demand independent evidence for technical claims; Governance needs domain experts; Protect people who raise concerns; In healthcare, unvalidated products harm patients
+
+=== Smallpox Eradication Programme | Healthcare | Success | Global | 1967-1980
+AR: استئصال الجدري، منظمة الصحة العالمية، حملات التطعيم، الترصد والاحتواء، برنامج عالمي
+S: The World Health Organization's intensified programme eradicated smallpox, the first human disease to be eliminated. The last natural case was in 1977 and eradication was declared in 1980.
+H: The programme moved from trying to vaccinate everyone to surveillance and containment: find each case and vaccinate the people around it. It used a heat-stable vaccine and a simple two-pronged needle, set clear measurable goals, and adapted tactics to each country.
+C: Clear and measurable goal; Strategy changed when evidence showed a better way; Simple and robust technology; Local teams adapted methods; International cooperation even between rival powers
+L: Define a goal that can be measured; Let field evidence change the strategy; Choose technology that works in real conditions; Measure outcomes, such as cases, not activity, such as doses given
+
+=== Tawakkalna Application | Healthcare | Success | Saudi Arabia | 2020-2021
+AR: تطبيق توكلنا، جائحة كورونا، التحول الرقمي الحكومي، الإطلاق السريع، سدايا
+S: Tawakkalna was launched in 2020 by the Saudi Data and Artificial Intelligence Authority to manage movement permits during the curfew. It then became the national health status application during the pandemic, with more than 20 million users, and later a general government services application.
+H: The first version was delivered in a short time with a narrow purpose. New functions were added in steps, such as health status and vaccination records, and the application was integrated with health and government databases. Its use was required to enter workplaces and shops, which drove adoption.
+C: Narrow first release delivered fast; Strong government sponsorship; Integration with existing national data; Incremental feature growth; Clear reason for people to adopt
+L: Start with a minimum product that solves one urgent need; Build on existing data platforms; Add scope in steps after the base is stable; Plan capacity for sudden nationwide demand
+
+=== Deepwater Horizon Blowout | Oil, Gas and Energy | Failure | United States | 2010
+AR: ديب ووتر هورايزون، تسرب خليج المكسيك، سلامة العمليات، ضغط الجدول والتكلفة، إدارة المقاولين
+S: In April 2010 the Macondo well in the Gulf of Mexico blew out. The Deepwater Horizon rig exploded, 11 workers died and roughly 4 to 5 million barrels of oil leaked over 87 days. The cost to BP exceeded 60 billion dollars.
+H: The well was behind schedule and over budget. Several decisions saved time but reduced safety margins, a pressure test showing a problem was misread, and the blowout preventer failed. Responsibility was split between the operator, the rig owner and the cement contractor.
+C: Schedule and cost pressure on safety-critical decisions; Warning signs explained away; Unclear responsibility between companies; Safety barrier that did not work when needed; Focus on personal safety statistics instead of process safety
+L: Treat every change that reduces safety margin as a formal risk decision; Give anyone authority to stop work; Define who decides when several contractors are involved; Test emergency equipment regularly; Measure process safety separately from personal injuries
+
+=== Piper Alpha Disaster | Oil, Gas and Energy | Failure | United Kingdom | 1988
+AR: بايبر ألفا، تصاريح العمل، تسليم الورديات، سلامة المنصات البحرية، إدارة الصيانة
+S: The Piper Alpha platform in the North Sea was destroyed by explosions and fire in July 1988. 167 people died. The inquiry led to a new safety regime for offshore work.
+H: A pump was under maintenance with its safety valve removed. The paperwork was not communicated at shift handover, and the night shift started the pump. Gas leaked and ignited. Fire walls were not built for explosions, firewater pumps were on manual, and nearby platforms kept feeding gas into the fire.
+C: Permit-to-work system not followed; Poor shift handover; Design that did not consider explosion; Emergency systems disabled; Production kept running during major maintenance
+L: Permit to work and shift handover are life-critical controls; Audit that procedures are followed, not only that they exist; Plan how to isolate connected facilities in an emergency; Operators must prove their safety case
+
+=== Kashagan Oil Field Development | Oil, Gas and Energy | Failure | Kazakhstan | 2000-2016
+AR: حقل كاشاغان، تجاوز التكلفة، ظروف قاسية، ائتلاف شركات، تأخير الإنتاج
+S: Kashagan in the Caspian Sea is one of the largest oil discoveries of recent decades. First oil was planned for 2005 and arrived in 2013, production stopped within weeks because of leaking pipelines, and it restarted in 2016. The cost of the first phase rose from about 10 billion dollars to around 50 billion.
+H: The field has high pressure, a lot of toxic hydrogen sulphide, shallow water and winter ice, so artificial islands were needed. Several international companies shared the project and operatorship changed. The pipelines cracked from the sour gas and had to be replaced.
+C: Technical difficulty underestimated; Consortium with shared and shifting leadership; Material selection problem in pipelines; Remote location with weak logistics; Disputes with the host government
+L: First-of-a-kind conditions need larger contingency; A consortium needs one clear operator; Verify material choices for the real environment; Stage very large developments
+
+=== Vogtle Nuclear Units 3 and 4 | Oil, Gas and Energy | Failure | United States | 2009-2024
+AR: محطة فوغتل النووية، تجاوز التكلفة والتأخير، تصميم غير مكتمل، إفلاس المقاول
+S: Two new reactors at Plant Vogtle in Georgia were estimated at about 14 billion dollars with operation in 2016 and 2017. They entered service in 2023 and 2024 at a cost above 30 billion dollars.
+H: Construction started with an incomplete design of a new reactor type, and prefabricated modules arrived with quality problems. The main contractor, Westinghouse, went bankrupt in 2017. The owners took over management and finished the project, while a similar project in South Carolina was cancelled.
+C: First-of-a-kind design not finished at start; Supply chain without recent nuclear experience; Fixed-price contract that the contractor could not carry; Regulatory changes and rework; Loss of skills after decades without building
+L: Finish the design before construction; Rebuild supply chain capability before depending on it; A fixed price does not transfer risk a contractor cannot absorb; Repeating a design brings learning, building one-offs does not
+
+=== Barakah Nuclear Power Plant | Oil, Gas and Energy | Success | United Arab Emirates | 2009-2024
+AR: محطة براكة للطاقة النووية، الإمارات، تصميم مرجعي مكرر، بناء القدرات الوطنية، الجاهزية التشغيلية
+S: The UAE built four reactors at Barakah with a Korean-led consortium under a contract of about 20 billion dollars. The first unit began commercial operation in 2021 and the fourth in 2024, making it the first nuclear power plant in the Arab world.
+H: The UAE chose a design already built in Korea, with a reference plant, and an experienced contractor. It created an independent regulator and trained a national workforce in parallel. The start of the first unit was delayed by a few years, mainly to make sure the operating organisation was ready.
+C: Proven design repeated four times on one site; Experienced contractor with a working supply chain; Independent regulator and international reviews; Stable government sponsorship and funding; Start-up postponed rather than rushed
+L: Choose proven designs and repeat them; Build the operating organisation alongside the plant; Accept a delay when readiness is in doubt; Stable sponsorship is a major success factor in megaprojects
+
+=== Apollo Programme | Aerospace and Defense | Success | United States | 1961-1972
+AR: برنامج أبولو، الهبوط على القمر، هندسة النظم، هدف واضح، إدارة برنامج ضخم
+S: Apollo landed astronauts on the Moon in July 1969, within the deadline set in 1961. At its peak it involved about 400,000 people and thousands of companies.
+H: NASA had a clear goal with a date, strong political and financial support, and built systems engineering and programme control methods to manage it. A fire in 1967 killed three astronauts and led to a redesign. Managers chose all-up testing of the Saturn V to save time, and missions increased in difficulty step by step.
+C: Clear, measurable and inspiring goal; Sustained funding and sponsorship; Systems engineering and configuration control; Learning from failure; Step-by-step missions that reduced risk
+L: A clear goal aligns a very large organisation; Manage interfaces with discipline; Investigate failures openly and act on them; Reduce risk through staged tests
+
+=== Space Shuttle Challenger | Aerospace and Defense | Failure | United States | 1986
+AR: مكوك تشالنجر، قرار الإطلاق، تجاهل تحذيرات المهندسين، تطبيع الانحراف، ضغط الجدول
+S: The space shuttle Challenger broke apart 73 seconds after launch in January 1986, killing seven astronauts. A rubber seal in a booster failed in cold weather.
+H: Engineers at the booster manufacturer warned the night before that the seals were not safe at low temperature and recommended delay. Under schedule pressure, managers asked them to prove it was unsafe rather than safe, and the recommendation was reversed. Seal damage had been seen on earlier flights and accepted as normal.
+C: Schedule pressure from an ambitious launch rate; Known defect accepted because earlier flights survived; Burden of proof reversed; Engineering concerns filtered before reaching the top
+L: Past success with a known defect is not evidence of safety; The burden is to prove it is safe to proceed; Make sure dissenting technical views reach decision makers; Schedule pressure must not override launch criteria
+
+=== Mars Climate Orbiter | Aerospace and Defense | Failure | United States | 1998-1999
+AR: مسبار المريخ المناخي، خطأ وحدات القياس، الواجهات بين الفرق، التحقق والاختبار
+S: NASA's Mars Climate Orbiter was lost on arrival at Mars in September 1999 because one team's software produced data in pound-force units while another team's software expected metric units.
+H: The mismatch caused small navigation errors during the nine-month flight. Navigators noticed that the trajectory looked wrong, but concerns were handled informally and not escalated. The project ran under a faster, better, cheaper policy with a small team and limited end-to-end testing.
+C: Interface specification not followed or verified; No end-to-end test of the data path; Concerns raised informally and not resolved; Small team under cost pressure
+L: Verify interfaces between teams and suppliers explicitly; Test the whole chain with real data; Use a formal process for anomalies; Cost savings on verification are false savings
+
+=== Boeing 737 MAX | Aerospace and Defense | Failure | United States | 2011-2019
+AR: بوينغ 737 ماكس، نظام MCAS، ضغط المنافسة، سلامة الطيران، الرقابة التنظيمية
+S: Two crashes of the Boeing 737 MAX in 2018 and 2019 killed 346 people, and the aircraft was grounded worldwide for about 20 months. The cost to Boeing was estimated at more than 20 billion dollars.
+H: To answer a competitor quickly, Boeing updated an old aircraft instead of designing a new one. Larger engines changed its handling, so software called MCAS was added. It depended on one sensor, was made more powerful late in development, and was not described to pilots, so that no simulator training would be needed. Much of the certification work was delegated to Boeing itself.
+C: Schedule and cost pressure from competition; Safety-critical function dependent on a single sensor; Design change not re-assessed for safety; Requirement to avoid pilot training shaped the design; Weak independent oversight
+L: Re-run the safety analysis whenever the design changes; No single point of failure in safety-critical functions; Commercial constraints must not define safety decisions; Independent review must be truly independent
+
+=== James Webb Space Telescope | Aerospace and Defense | Mixed | United States | 1996-2021
+AR: تلسكوب جيمس ويب، تجاوز التكلفة، مشروع فريد من نوعه، الاختبارات الصارمة، إعادة التخطيط
+S: The James Webb Space Telescope was first imagined at about one billion dollars with launch around 2007. It launched in December 2021 at about 10 billion dollars. Its deployment in space, with hundreds of single points of failure, worked perfectly.
+H: Early estimates were made before the technology existed. A review in 2010 found the budget and reserves unrealistic, and the project was replanned with a new baseline and stronger management. Later delays came from workmanship errors found in testing. The team tested and rehearsed deployment many times because repair in space was impossible.
+C: First estimates made before technologies were mature; Too little management reserve in early years; Replan with realistic baseline and oversight; Extremely thorough testing
+L: Mature critical technology before committing to cost and date; Hold reserves that match the uncertainty; Re-baseline honestly when the plan is broken; When failure cannot be repaired, testing is the best investment
+
+=== SpaceX Falcon 9 Reusability | Aerospace and Defense | Success | United States | 2011-2017
+AR: سبيس إكس، فالكون 9، إعادة استخدام الصواريخ، التطوير التكراري، التعلم من الفشل
+S: SpaceX developed a rocket whose first stage returns and lands for reuse. The first landing succeeded in December 2015 and the first reflight in March 2017, sharply lowering launch cost.
+H: SpaceX tested landing during commercial missions after the customer's payload was on its way, so each attempt cost little. Many early landings failed and each one supplied data for the next. Design, manufacturing and testing were kept in-house for fast changes.
+C: Iterative testing with real flights; Failures treated as planned learning; Vertical integration and fast decision cycles; Experiments attached to paying missions
+L: Design experiments so that failure is cheap; Iterate hardware where possible; Separate what must not fail from what may fail; Short feedback loops beat long analysis in uncertain technology
+
+=== Ariane 5 Flight 501 | Aerospace and Defense | Failure | France | 1996
+AR: أريان 5، إعادة استخدام البرمجيات، خطأ برمجي، اختبار النظام، افتراضات التصميم
+S: The first Ariane 5 rocket veered off course and destroyed itself about 37 seconds after launch in June 1996, with four satellites on board.
+H: Guidance software was reused from Ariane 4. A number conversion overflowed because Ariane 5 flew a faster trajectory, and both the main and backup units, running identical software, shut down. The function that failed was not even needed after lift-off, and the software had not been tested with Ariane 5 flight data.
+C: Software reused without checking its assumptions; No test with realistic trajectory data; Identical backup offered no protection against a design error; Unneeded code left running
+L: Reused components must be re-validated in the new context; Test with realistic operational data; Redundancy does not protect against common design faults; Remove or disable functions that are not needed

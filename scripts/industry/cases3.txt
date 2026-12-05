@@ -1,0 +1,209 @@
+=== TSB Bank IT Migration | Banking and Fintech | Failure | United Kingdom | 2018
+AR: بنك تي إس بي، ترحيل الأنظمة البنكية، انقطاع الخدمة، اختبار غير كاف، ترحيل البيانات
+S: In April 2018 TSB moved about 5 million customers to a new banking platform in one weekend. Up to 1.9 million customers lost access to their accounts, some saw other people's data, and problems lasted for weeks. The cost exceeded 300 million pounds, regulators fined the bank about 48 million pounds and the chief executive resigned.
+H: TSB was leaving the systems of its former owner and adopting a platform from its new parent. The migration was done as a single event. Testing was incomplete, one of the two data centres was not fully tested, and the board accepted assurances that the platform was ready.
+C: Big-bang migration of all customers; Go-live decision based on incomplete testing; Schedule driven by the cost of renting the old system; Board did not challenge readiness evidence; Too little capacity to handle the incident
+L: Migrate customers in waves; Define go-live criteria in advance and respect them; Test production infrastructure fully; Boards must ask for evidence, not assurances; Prepare call-centre and communication capacity for cutover
+
+=== Knight Capital Trading Software Deployment | Banking and Fintech | Failure | United States | 2012
+AR: نايت كابيتال، خطأ نشر البرمجيات، التداول الآلي، إدارة الإصدارات، الخسارة في دقائق
+S: On 1 August 2012 the trading firm Knight Capital lost about 440 million dollars in 45 minutes because of a faulty software deployment. The firm had to be rescued and was later sold.
+H: New code was installed by hand on eight servers, but one server was missed. A reused setting activated old, unused code on that server, which sent millions of unintended orders. Automated warning emails before the market opened were not acted on, and there was no quick way to stop the system.
+C: Manual deployment without verification; Dead code left in production; Reuse of an old configuration flag; No kill switch; Alerts not monitored
+L: Automate deployment and verify every server; Remove unused code; Have a tested kill switch for automated systems; Treat alerts as part of the process; Review deployments with a second person
+
+=== M-Pesa Mobile Money | Banking and Fintech | Success | Kenya | 2005-2010
+AR: إم بيسا، المحفظة الإلكترونية، الشمول المالي، مشروع تجريبي، شبكة الوكلاء
+S: M-Pesa, launched by Safaricom in Kenya in 2007, lets people send money by mobile phone. It reached millions of users within two years and most Kenyan adults within a few more.
+H: A pilot tested microloan repayments, and the team saw that users were using it to send money to each other. The product was simplified to one message: send money home. Safaricom built a large network of agents for cash in and out, and the regulator allowed the service to grow while rules were developed.
+C: Pilot that revealed the real customer need; Very simple proposition; Agent network built with care; Supportive regulator; Dominant mobile operator with a trusted brand
+L: Watch what pilot users actually do; Simplify the offer to one clear use; Distribution is as important as technology; Involve the regulator early
+
+=== India Unified Payments Interface | Banking and Fintech | Success | India | 2016-2020
+AR: واجهة المدفوعات الموحدة، المدفوعات الفورية، المعايير المفتوحة، البنية الرقمية العامة
+S: India's Unified Payments Interface, launched in 2016, lets any bank account pay any other instantly through any participating app. It grew to billions of transactions per month within a few years.
+H: A shared non-profit payments body built an open, interoperable standard on top of existing instant payment rails and the national identity system. Banks and technology companies competed on apps while sharing the same infrastructure. The service was free for users.
+C: Open standard and interoperability; Built on existing infrastructure; Regulator and industry working together; Private apps driving adoption; Zero cost to users
+L: Platforms grow when competitors can build on a shared standard; Reuse existing rails; Separate the infrastructure from the customer apps; Plan capacity for exponential growth
+
+=== ING Agile Transformation | Banking and Fintech | Success | Netherlands | 2015-2017
+AR: بنك آي إن جي، التحول الرشيق، الفرق متعددة التخصصات، إعادة هيكلة المؤسسة
+S: ING reorganised about 3,500 head-office staff in the Netherlands into small multidisciplinary squads grouped in tribes, inspired by technology companies. Time to market and employee engagement improved.
+H: Everyone at headquarters had to reapply for a role, and selection focused on mindset. The bank moved to shared offices without departments, introduced quarterly business reviews to align priorities, and invested in automated delivery pipelines at the same time.
+C: Visible commitment from the top; Whole-organisation change instead of isolated pilots; Technical enablers built with the organisational change; Clear model for aligning priorities
+L: Agile at scale is an organisational change, not a team method; Leaders must change their own way of working; Technical delivery capability must improve in parallel; Expect to lose some people and plan for it
+
+=== Wells Fargo Sales Practices Scandal | Banking and Fintech | Failure | United States | 2011-2016
+AR: ويلز فارغو، الأهداف البيعية، حوافز خاطئة، حسابات وهمية، ثقافة المؤسسة
+S: Wells Fargo employees opened millions of accounts without customer consent in order to meet sales targets. The bank paid billions of dollars in fines and settlements and its chief executive resigned.
+H: Branch staff had demanding daily targets for products per customer and feared dismissal if they missed them. Complaints and internal warnings were treated as individual misconduct, and thousands of employees were dismissed over several years before leadership accepted that the incentive system was the cause.
+C: Unrealistic targets tied to pay and job security; Measuring activity instead of customer value; Warnings handled as isolated cases; Decentralised structure that hid the pattern
+L: What you measure and reward is what you get; Check targets for the behaviour they encourage; Many similar individual failures indicate a system problem; Listen to complaints and whistleblowers
+
+=== Iridium Satellite Phone System | Telecommunications | Failure | United States | 1987-1999
+AR: إيريديوم، هواتف الأقمار الصناعية، تغير السوق، التكلفة الغارقة، دراسة الجدوى
+S: Iridium launched a network of 66 satellites for global mobile phones at a cost of about 5 billion dollars. Commercial service began in late 1998 and the company filed for bankruptcy nine months later with only tens of thousands of customers.
+H: The idea was conceived in the late 1980s. During the eleven years of development, ground-based mobile networks spread and became cheap. Iridium phones were large, expensive and did not work indoors. The business case was not revisited, and financing required customer numbers that were unreachable. The network was later bought for a small sum and runs profitably for niche users.
+C: Market changed during a long development; Business case not updated; Technical achievement valued over customer need; High fixed cost needing mass adoption; Escalation of commitment
+L: Revalidate the business case at every stage gate; Long projects face moving markets; Be ready to stop or change despite sunk cost; Define the target customer realistically
+
+=== Reliance Jio Network Launch | Telecommunications | Success | India | 2010-2017
+AR: ريلاينس جيو، إطلاق شبكة الجيل الرابع، اكتساب المشتركين، استثمار ضخم، الهند
+S: Reliance Jio launched a nationwide 4G-only network in India in September 2016 and gained about 100 million subscribers in under six months, then became the country's largest operator.
+H: The company invested more than 30 billion dollars to build an all-IP network with deep fibre before launch. It offered free voice and months of free data, used the national digital identity for instant activation, and sold low-cost handsets.
+C: Network built at full scale before launch; New technology with no legacy; Aggressive pricing backed by a strong parent; Paperless onboarding; Long-term investor patience
+L: A greenfield design can leapfrog legacy competitors; Remove friction from customer onboarding; Capacity must be ready for the demand a low price creates; Such strategies need very deep funding
+
+=== Australia National Broadband Network | Telecommunications | Mixed | Australia | 2009-2020
+AR: شبكة النطاق العريض الوطنية، تغيير النطاق السياسي، الألياف الضوئية، مشروع بنية تحتية وطني
+S: Australia's National Broadband Network began as a plan to connect most homes with fibre. After a change of government in 2013 it was changed to a mix of fibre, copper and cable. The build was declared complete in 2020 at about 51 billion Australian dollars, and upgrades to fibre began soon after.
+H: The original plan was announced with little detailed analysis and the early rollout was slow. The new government expected the mixed approach to be faster and cheaper, but the copper and cable networks needed costly repairs and gave lower speeds.
+C: Political decisions about technical design; Change of scope midway; Optimistic early rollout targets; Condition of old networks unknown
+L: Infrastructure lasting decades needs cross-party agreement; Changing technology midway is expensive; Verify the condition of existing assets before relying on them; Design for future demand
+
+=== UK Emergency Services Network | Telecommunications | Failure | United Kingdom | 2015-2024
+AR: شبكة خدمات الطوارئ البريطانية، تأخير المشروع، تقنية غير ناضجة، إدارة الموردين
+S: The UK planned to replace the radio system of police, fire and ambulance services with a new service on a commercial 4G network by 2019. The switch has been delayed by many years and the forecast cost has risen by billions of pounds, while the old system is still being paid for.
+H: The approach depended on technology standards that did not exist when the programme began. The schedule was optimistic, and key supplier contracts had to be renegotiated or ended. Users were not confident the new system would be as reliable.
+C: Dependence on immature technology; Over-optimistic schedule; Supplier and commercial problems; Insufficient user confidence and involvement; Cost of running old and new in parallel
+L: Do not fix dates on technology that does not exist yet; Critical services need proven reliability before switch-over; Budget for the overlap period; Keep users involved in acceptance criteria
+
+=== Google Fiber Rollout | Telecommunications | Mixed | United States | 2010-2016
+AR: غوغل فايبر، الألياف إلى المنازل، تكلفة التنفيذ، تصاريح البلديات، التوقف عن التوسع
+S: Google Fiber offered gigabit internet in several US cities from 2012. In 2016 it paused expansion and reduced staff because building fibre was slower and more expensive than expected. It pushed competitors to upgrade their networks.
+H: Digging and attaching cables to poles needed permits and cooperation from competitors who owned the poles. A cheaper shallow-trench method failed in one city and the service was withdrawn there.
+C: Civil works cost underestimated; Dependence on third-party poles and permits; Experimental construction method that failed; Unclear commercial goal
+L: In network rollouts, civil works and permits dominate cost and schedule; Pilot new construction methods at small scale; Secure access rights before committing dates; Define what success means
+
+=== Los Angeles Schools iPad Programme | Education | Failure | United States | 2013-2014
+AR: آيباد مدارس لوس أنجلوس، التقنية في التعليم، المشتريات، تدريب المعلمين، إلغاء المشروع
+S: The Los Angeles school district planned to give an iPad with digital curriculum to each of about 650,000 students, at a cost of about 1.3 billion dollars. The programme was cancelled within about a year.
+H: The devices were bought before the curriculum software was complete. Students bypassed security settings within days, schools lacked good wifi, and teachers were not trained. The procurement process was questioned because of contacts between officials and vendors.
+C: Technology purchased before the educational goal was defined; Incomplete content; Infrastructure and teacher training not ready; Rollout too fast; Procurement integrity concerns
+L: Start from the learning objective, not the device; Pilot in a few schools and evaluate; Train teachers and prepare networks first; Keep procurement transparent
+
+=== One Laptop per Child | Education | Mixed | Global | 2005-2014
+AR: حاسوب لكل طفل، التعليم في الدول النامية، افتراضات المشروع، الدعم والصيانة
+S: One Laptop per Child aimed to sell a 100 dollar laptop to governments for hundreds of millions of children. The laptop cost about twice as much and about 3 million were distributed. Studies found little improvement in learning in most places.
+H: The project focused on designing the device and assumed children would learn by themselves. Many countries that had shown interest did not order. Where laptops were delivered, teachers were often not trained and repairs and electricity were problems.
+C: Assumption that hardware alone changes learning; Price target missed; Commitments from governments not secured; Little support for teachers and maintenance
+L: Test the theory of change with pilots and measurement; Deliver the whole solution including training and support; Confirm customer commitment; Involve teachers as key stakeholders
+
+=== inBloom Student Data Platform | Education | Failure | United States | 2011-2014
+AR: إن بلوم، بيانات الطلاب، الخصوصية، إشراك أولياء الأمور، إدارة أصحاب المصلحة
+S: inBloom was a non-profit funded with about 100 million dollars to build a shared platform for student data in US schools. It closed in 2014 after parents and privacy advocates opposed it and states withdrew.
+H: The technology worked, but the organisation did not explain clearly what data would be stored, who could see it and why it was useful. Parents heard about it from critics first. One state after another cancelled its participation.
+C: Stakeholders outside the school system ignored; Poor communication of purpose and safeguards; Privacy concerns underestimated; Benefits not visible to parents and teachers
+L: Identify all stakeholders, including those who can stop the project; Address privacy from the first day; Explain benefits in the audience's own terms; A technically sound project can fail on trust
+
+=== The Open University | Education | Success | United Kingdom | 1965-1971
+AR: الجامعة المفتوحة، التعليم عن بعد، ابتكار تعليمي، مشروع حكومي ناجح
+S: The Open University, founded in 1969 with its first students in 1971, offered degrees by distance learning to adults without entry requirements. It became one of the largest universities in the United Kingdom, with more than two million students over time.
+H: A planning committee designed the teaching model before launch: printed course materials made by teams, television and radio broadcasts, local tutors and summer schools. Strong political sponsors protected it from scepticism and budget cuts.
+C: Committed political sponsor; Clear mission for an unserved group; Quality of course design by teams; Mix of media with human support; Planning before launch
+L: A new delivery model needs a protected start and a strong sponsor; Blend technology with personal support; Invest in quality to gain credibility; Design for the real constraints of the learners
+
+=== Madrasati E-Learning Platform | Education | Success | Saudi Arabia | 2020-2021
+AR: منصة مدرستي، التعليم عن بعد، جائحة كورونا، وزارة التعليم، التحول الرقمي
+S: The Saudi Ministry of Education launched the Madrasati platform for the 2020-2021 school year so that about six million students could continue schooling remotely during the pandemic.
+H: The platform was prepared in a few months, combining virtual classrooms, assignments and tests with existing tools, and supported by national educational TV channels for those with weak internet. Teachers were trained online, and school times were staggered to reduce load.
+C: Urgent and clear goal with top sponsorship; Use of existing tools instead of building everything; Alternative channels for access; Training of teachers at scale; Load managed by scheduling
+L: In an emergency, integrate proven components; Provide a fallback channel for users without access; Train users before launch; Manage peak load with operational measures as well as technology
+
+=== Estonia X-Road and e-Government | Government and Public Sector | Success | Estonia | 2001-2015
+AR: إستونيا، الحكومة الإلكترونية، تبادل البيانات، الهوية الرقمية، التحول الرقمي
+S: Estonia built a secure data exchange layer called X-Road and a national digital identity, and put almost all public services online. Citizens enter their data once and agencies exchange it.
+H: Instead of one central database, each agency kept its own system and connected through a standard exchange layer. Digital identity was made mandatory. Laws established the once-only principle and let citizens see who looked at their data.
+C: Simple common architecture; Decentralised ownership with shared standards; Mandatory digital identity; Legal framework alongside technology; Transparency that builds trust
+L: Connect existing systems with standards rather than replacing them; Identity is the foundation of digital services; Change laws and processes with the technology; Trust is a design requirement
+
+=== India Aadhaar Identity Programme | Government and Public Sector | Success | India | 2009-2016
+AR: آدهار، الهوية الرقمية الوطنية، التسجيل الحيوي، مشروع وطني واسع النطاق
+S: Aadhaar gave a unique identity number based on fingerprints and iris scans to more than one billion residents of India in about seven years.
+H: A small authority led by an experienced technology executive kept the scope minimal: identity only, with few data fields. Enrolment was outsourced to many competing agencies paid per successful enrolment, using open standards and devices from several vendors. Privacy and exclusion concerns led to court cases and legal limits on use.
+C: Minimal and clear scope; Leadership with technology experience; Ecosystem of partners paid for results; Open standards; Phased scaling
+L: Keep the core scope small; Pay partners for outcomes; Avoid dependence on one vendor; Address privacy and exclusion risks early
+
+=== Canada Phoenix Pay System | Government and Public Sector | Failure | Canada | 2009-2018
+AR: نظام فينيكس للرواتب، رواتب موظفي الحكومة، خفض النطاق، تجاهل التحذيرات، فشل الإطلاق
+S: The Canadian government replaced its payroll system for about 290,000 employees with Phoenix in 2016. More than half of employees were paid incorrectly. A project meant to save about 70 million dollars a year has cost more than 2 billion dollars to fix.
+H: To stay within budget and schedule, managers removed functions, cut testing and cancelled the pilot. Experienced pay advisers were laid off before the system was proven. Warnings from departments and an outside review were not passed to senior officials.
+C: Scope and testing cut to protect budget and date; No pilot; Savings taken before benefits existed; Executives rewarded for on-time delivery; No independent oversight
+L: Never cancel the pilot of a payroll system; Do not remove the people until the system works; Report risks upward honestly; Judge success by outcome, not delivery date
+
+=== UK Post Office Horizon System | Government and Public Sector | Failure | United Kingdom | 1999-2019
+AR: نظام هورايزون، مكتب البريد البريطاني، أخطاء برمجية، الثقة العمياء بالنظام، مساءلة
+S: The Horizon accounting system used in UK post offices had defects that created false shortfalls. The Post Office prosecuted more than 700 branch operators for theft and fraud based on its data. Courts later overturned convictions and compensation is expected to exceed a billion pounds.
+H: The organisation insisted the system was reliable, told each operator that nobody else had problems, and did not disclose known bugs or that the supplier could change branch data remotely. It took a long legal campaign to establish the truth.
+C: Assumption that the computer is right; Known defects not disclosed; Users blamed instead of the system; Weak governance over supplier and legal teams
+L: Treat repeated user complaints as evidence of a system problem; Keep and disclose defect records; Give users a fair way to dispute system data; The human cost of IT failure can be severe
+
+=== GOV.UK Single Government Website | Government and Public Sector | Success | United Kingdom | 2011-2014
+AR: الموقع الحكومي الموحد، الخدمات الرقمية الحكومية، التصميم حول المستخدم، التنفيذ الرشيق
+S: The UK Government Digital Service replaced hundreds of government websites with one site, GOV.UK, launched in 2012. It was built by a small in-house team quickly and cheaply and became a model for other governments.
+H: The team built a prototype in about twelve weeks, then a beta, and released improvements continuously. It worked from published design principles starting with user needs, wrote content in plain language, and had ministerial support to close old sites.
+C: Small skilled in-house team; Prototype then beta then live; Focus on user needs and data; Strong political sponsor; Common standards for all services
+L: Show a working prototype early to win support; Start with user needs; Build internal capability; Standards allow many teams to deliver consistently
+
+=== Absher Platform | Government and Public Sector | Success | Saudi Arabia | 2010-2020
+AR: منصة أبشر، الخدمات الحكومية الإلكترونية، وزارة الداخلية، التحول الرقمي، رؤية 2030
+S: Absher is the Saudi Ministry of Interior's electronic services platform. It lets citizens and residents complete services such as passports, residency, traffic and civil affairs online, with tens of millions of users and hundreds of services.
+H: Services were added step by step, beginning with a few high-volume transactions. The platform is connected to the national information centre's databases, and identity verification was provided through kiosks and later fully online. Mobile applications made it the main channel.
+C: Incremental addition of services; Strong central data infrastructure; High-volume services chosen first; Sustained government sponsorship; Simple mobile access
+L: Begin with the transactions people need most often; Integrate back-end data before adding front-end services; Make identity verification easy and secure; Grow a platform in steps
+
+=== Australian Online Census 2016 | Government and Public Sector | Failure | Australia | 2016
+AR: التعداد السكاني الإلكتروني، تعطل الموقع، هجمات حجب الخدمة، اختبار الجاهزية
+S: On census night in August 2016 the Australian online census form was taken offline for about 40 hours after denial-of-service attacks and a hardware failure. Millions could not complete it that night.
+H: The protection against attacks from overseas had not been properly tested. When a router failed and monitoring showed unusual traffic, officials feared data theft and shut the site as a precaution. Communication with the public was confused.
+C: Protection measures not tested; Single points of failure; Incident response not rehearsed; Poor crisis communication
+L: Test defences and failover under realistic conditions; Rehearse incident response with decision makers; Prepare public communication in advance; Events with a fixed date need extra resilience
+
+=== London 2012 Olympic Games | Events and Sports | Success | United Kingdom | 2005-2012
+AR: أولمبياد لندن 2012، إدارة البرامج، التسليم في الموعد، الإرث، سلامة مواقع البناء
+S: London delivered the venues and infrastructure for the 2012 Olympic and Paralympic Games on time and within the revised public budget of about 9.3 billion pounds, with no construction deaths.
+H: A dedicated delivery authority was created with a private delivery partner. The first two years were spent on planning, land and design. The programme used standard contracts that encourage collaboration, held contingency centrally, and planned the after-use of every venue.
+C: Dedicated organisation with clear authority; Experienced delivery partner; Thorough planning before construction; Strong change control and central contingency; Legacy planned from the start
+L: An immovable deadline requires early planning and early decisions; Hold contingency at programme level; Plan the legacy with the project; Safety performance follows leadership attention
+
+=== Montreal 1976 Olympic Games | Events and Sports | Failure | Canada | 1970-1976
+AR: أولمبياد مونتريال 1976، تجاوز التكلفة، الملعب الأولمبي، ديون طويلة الأمد
+S: The Montreal Games cost many times the original estimate, and the city finished paying the debt in 2006, thirty years later. The Olympic stadium's tower and roof were not finished in time.
+H: The stadium design was complex and unique. Construction started late, labour disputes stopped work for months, and inflation was high. With the date fixed, costs became uncontrollable and the provincial government took over.
+C: Complex one-off design; Late start; Labour strikes; Weak cost control under deadline pressure; No contingency
+L: With a fixed date, choose simple and proven designs; Start early; When time cannot move, cost absorbs every problem; Plan labour relations as a risk
+
+=== Los Angeles 1984 Olympic Games | Events and Sports | Success | United States | 1979-1984
+AR: أولمبياد لوس أنجلوس 1984، استخدام المنشآت القائمة، الرعاية التجارية، فائض مالي
+S: The 1984 Games were privately financed and ended with a surplus of more than 200 million dollars, changing how the Olympics are funded.
+H: After Montreal, few cities wanted the Games, so Los Angeles negotiated good terms. The organisers used existing stadiums and university housing, built very little, sold exclusive sponsorships to fewer companies at higher prices, and relied on volunteers.
+C: Existing venues instead of new construction; Strong negotiating position; Innovative sponsorship model; Tight cost control; Large volunteer force
+L: The cheapest project is the one you do not build; Reuse existing assets; Negotiate constraints before committing; Design revenue as carefully as cost
+
+=== Fyre Festival | Events and Sports | Failure | Bahamas | 2017
+AR: مهرجان فاير، فشل تنظيم الفعاليات، وعود تسويقية، غياب التخطيط اللوجستي
+S: Fyre Festival was promoted as a luxury music festival on a Bahamian island. Guests arrived to find disaster-relief tents, little food and no performers. The event was cancelled on the first day and its founder was jailed for fraud.
+H: Marketing by celebrities sold tickets months before any planning. The team had no experience in events and only a few months. Experts who advised postponing were ignored or replaced, and the site lacked water, power and housing.
+C: Marketing promises made before feasibility was checked; Impossible timeline; No experienced event team; Warnings ignored; Money raised on false statements
+L: Check feasibility before selling; Listen to experienced professionals; Infrastructure and logistics are the core of an event; Cancel early when delivery is impossible
+
+=== Qatar 2022 FIFA World Cup | Events and Sports | Mixed | Qatar | 2010-2022
+AR: كأس العالم قطر 2022، بناء الملاعب، البنية التحتية، رعاية العمال، تنظيم الفعاليات الكبرى
+S: Qatar built or rebuilt eight stadiums, a metro, an airport expansion and other infrastructure for the first World Cup in the Arab world. The tournament ran smoothly in November and December 2022. The programme was criticised internationally over the treatment of migrant workers, and labour laws were reformed during the period.
+H: The tournament was moved from summer to winter because of heat. The compact geography allowed fans to attend several matches a day. One stadium was built from shipping containers to be dismantled afterwards. Total national infrastructure spending linked to the period was very high.
+C: Long preparation time and strong funding; Central delivery committee; Compact event plan; Worker welfare problems that damaged reputation; Legacy plans to reduce stadium capacity
+L: Social and labour standards are project risks and success criteria; Mega events can accelerate national infrastructure; Plan legacy use to avoid empty venues; Reputation is shaped by how the work is done
+
+=== Jamarat Bridge Redevelopment | Events and Sports | Success | Saudi Arabia | 2006-2009
+AR: جسر الجمرات، إدارة الحشود، الحج، سلامة الحشود، منى
+S: After repeated crowd disasters at the Jamarat in Mina, including about 346 deaths in 2006, Saudi Arabia replaced the bridge with a multi-level structure able to handle about 300,000 pilgrims per hour. Since then the stoning ritual there has been far safer.
+H: The old bridge was demolished immediately after the 2006 Hajj and the new one built in phases between seasons so that it could be used each year. Crowd scientists modelled the flows. The pillars were changed to long walls, movement became one-way with separate entrances and exits, and groups were given scheduled times.
+C: Design based on crowd flow analysis; One-way routes and many entrances; Scheduling of groups; Construction phased around a fixed annual event; Strong sponsorship and funding
+L: Design venues from crowd flow, not architecture alone; Combine infrastructure with scheduling and operations; Phase work around fixed events; Learn systematically from incidents
+
+=== Astroworld Festival Crowd Crush | Events and Sports | Failure | United States | 2021
+AR: مهرجان أستروورلد، تدافع الحشود، خطة الطوارئ، صلاحية إيقاف العرض
+S: A crowd surge during a concert at the Astroworld Festival in Houston in November 2021 killed ten people and injured hundreds.
+H: The crowd pressed toward the stage and people were crushed in a section with barriers. Earlier in the day fans had broken through entrances. The event plan did not address crowd surge, and it was unclear who had authority to stop the show, which continued for more than half an hour after an emergency was declared.
+C: Crowd density not controlled; Emergency plan without a surge scenario; Unclear authority to stop the show; Weak communication between security, medics and production; Warning signs earlier in the day
+L: Define in advance who can stop the event and how; Monitor crowd density in each section; Include crowd surge in the risk register; Give all teams a shared communication channel

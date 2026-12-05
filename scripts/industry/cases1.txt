@@ -1,0 +1,181 @@
+=== Hershey ERP and Supply Chain Go-Live 1999 | Logistics and Supply Chain | Failure | United States | 1996-1999
+AR: هيرشي، فشل نظام ERP، سلسلة الإمداد، التوزيع، موسم الذروة، الإطلاق الشامل
+S: Hershey replaced its legacy systems with SAP, a planning system and a CRM system in one big-bang go-live in July 1999, just before its Halloween and Christmas peak. Orders could not be processed and shipped, and the company failed to deliver roughly 100 million dollars of confirmed orders although the product was in the warehouses.
+H: The original plan was 48 months, but management compressed it to about 30 months to finish before the year 2000. Three systems went live together in the busiest ordering period of the year. Inventory existed but was not visible to the order system, so trucks left partly empty and retailers turned to competitors. Quarterly profit fell by about 19 percent and the share price dropped.
+C: Schedule compressed far below the vendor's recommended duration; Big-bang cutover of three integrated systems at once; Go-live placed right before peak season; Testing and data set-up for warehouse locations incomplete; Staff not trained enough on the new processes
+L: Never schedule a logistics or ERP cutover before peak season; Prefer phased go-live by module or site; Do not trade testing time for a calendar date; Verify inventory and location data in the new system before switching; Keep a fallback way to ship orders
+
+=== Nike and i2 Demand Planning System | Logistics and Supply Chain | Failure | United States | 2000-2001
+AR: نايكي، التنبؤ بالطلب، تخطيط الإمداد، فائض المخزون، نظام التخطيط
+S: Nike implemented a new demand and supply planning system from i2 as part of a large supply chain programme. The system produced wrong factory orders: too many units of slow-selling shoes and too few of popular models. Nike announced about 100 million dollars in lost sales in one quarter and its share price fell sharply.
+H: The planning software was heavily customised and connected to legacy systems, and it went live before it was stable and before planners were trained to check its output. Duplicate and incorrect orders were sent to factories. Nike had to discount surplus stock and airfreight the shoes that were short.
+C: Heavy customisation of a planning tool for a business with tens of thousands of products; Go-live without a pilot or a parallel run; Forecast output trusted without human review; Integration with legacy order systems not fully tested; Rushed deployment ahead of the wider ERP rollout
+L: Run a new planning system in parallel with the old one and compare results; Pilot on one product line first; Planners must be able to challenge system forecasts; Limit customisation; Nike later completed its supply chain programme successfully with a slower, phased approach
+
+=== Target Canada Expansion | Retail and E-commerce | Failure | Canada | 2011-2015
+AR: تارجت كندا، التوسع الدولي، الرفوف الفارغة، بيانات المنتجات، افتتاح المتاجر، سلسلة الإمداد
+S: Target entered Canada by buying the leases of a discount chain and opening about 124 stores within its first year, growing to 133. Stores opened with empty shelves and higher prices than shoppers expected. Target closed all Canadian stores in early 2015, less than two years after opening, with losses of several billion dollars.
+H: To justify the lease purchase, Target committed to open very quickly. It adopted a new ERP system (SAP) for Canada and had to enter data for about 75,000 products in a short time. Much of the item data was wrong: dimensions, pack quantities and currency. Distribution centres filled up while stores were empty because the replenishment system did not work. Customers who knew the US stores were disappointed and did not return.
+C: Schedule driven by the real estate deal rather than readiness; Too many stores opened at once with no pilot; New ERP with inaccurate master data entered under time pressure; Three new distribution centres starting at the same time; Assortment and prices not matched to Canadian expectations; Problems hidden by over-optimistic reporting
+L: Open a few stores, learn, then scale; Master data quality is a critical path activity with an owner; Do not combine a new country, new systems and new supply chain in one step; First impressions in retail are hard to recover; Let readiness, not the deal, set the opening date
+
+=== Webvan Online Grocery | Retail and E-commerce | Failure | United States | 1996-2001
+AR: ويب فان، البقالة الإلكترونية، التوصيل، التوسع السريع، اقتصاديات الوحدة، المستودعات المؤتمتة
+S: Webvan was an online grocery delivery start-up that raised roughly 800 million dollars and built highly automated warehouses in many US cities before its model was profitable in any of them. It went bankrupt in 2001.
+H: Webvan ordered a billion-dollar programme of large automated distribution centres and expanded to several cities within about 18 months. Order volumes stayed far below the capacity the warehouses needed to cover their fixed cost. Each delivery lost money, and when capital markets closed after the dot-com crash the company ran out of cash.
+C: National expansion before proving the model in the first city; Heavy fixed investment in custom automation; Demand forecasts far above actual adoption; Thin grocery margins unable to pay for free delivery; Management from outside the grocery business
+L: Prove unit economics in one market before scaling; Keep fixed cost low until demand is known; Stage investment with go/no-go gates; Later online grocers succeeded by using existing stores and slower growth; Growth is not evidence of viability
+
+=== Walmart Cross-Docking and Retail Link | Logistics and Supply Chain | Success | United States | 1980s-1990s
+AR: وول مارت، العبور المباشر، مشاركة البيانات مع الموردين، كفاءة التوزيع، إدارة المخزون
+S: Walmart built a distribution system based on cross-docking, its own truck fleet, satellite communications and sharing sales data with suppliers through its Retail Link system. It became the lowest-cost retailer in the United States.
+H: Goods arriving at distribution centres were moved directly to outbound trucks, often within a day, instead of being stored. Stores were built around distribution centres. Point-of-sale data flowed to suppliers so they could plan replenishment, and in some categories suppliers managed inventory themselves.
+C: Long-term investment in logistics as a core capability; Stores located around distribution centres; Real-time sales data shared with suppliers; Incremental improvement over many years; Partnership with major suppliers such as Procter and Gamble
+L: Information sharing reduces the bullwhip effect; Design network, technology and supplier relationships together; Logistics capability can be a strategy, not a cost; Build step by step and standardise before scaling
+
+=== Zara Fast Fashion Supply Chain | Logistics and Supply Chain | Success | Spain | 1990s-2010s
+AR: زارا، إنديتكس، الموضة السريعة، سرعة الاستجابة، زمن التوريد القصير
+S: Zara (Inditex) designed a supply chain that takes a garment from design to store in a few weeks, against months for traditional retailers. It produces small batches, ships to stores twice a week and adjusts production to real sales.
+H: Zara kept a large share of production close to its Spanish base, centralised distribution, and gave store managers a direct line to designers. It accepted higher production cost in exchange for speed, low inventory and few markdowns.
+C: Short lead times through nearby production; Small batches that limit the cost of wrong forecasts; Fast feedback from stores to design; Central distribution with fixed delivery rhythms; Spare capacity kept deliberately for flexibility
+L: Speed and flexibility can be worth more than the lowest unit cost; Reduce batch size to reduce forecast risk; Build feedback loops from customers into planning; Total cost includes markdowns and unsold stock
+
+=== KFC UK Chicken Shortage after Logistics Provider Switch | Logistics and Supply Chain | Failure | United Kingdom | 2018
+AR: كنتاكي، تغيير مزود الخدمات اللوجستية، مستودع واحد، إغلاق الفروع، نقطة فشل واحدة
+S: In February 2018 KFC in the UK switched its delivery contract from a specialist food distributor to a new partnership led by DHL. Within days most of its roughly 900 restaurants closed because chicken was not delivered.
+H: The previous provider used several depots. The new operation started from a single warehouse in the centre of England. Road accidents near the site, system problems and an operation not yet ready caused deliveries to fail across the country. Hundreds of restaurants stayed closed for days and KFC later returned part of the contract to the former provider.
+C: Network changed from several depots to one, creating a single point of failure; Big-bang switch on one date with no overlap; New operation not tested at full volume; Perishable product with no buffer stock; Cost savings prioritised over resilience
+L: When changing 3PL, run both providers in parallel and move regions in waves; Test at full volume before cutover; Avoid a single warehouse for a national fresh-food network; Honest and quick public communication helped KFC protect its brand; Include resilience in the selection criteria, not only price
+
+=== Maersk Recovery from NotPetya | Cybersecurity | Mixed | Denmark | 2017
+AR: ميرسك، هجوم سيبراني، نوت بيتيا، استمرارية الأعمال، استعادة الأنظمة، الشحن البحري
+S: In June 2017 the NotPetya malware destroyed most of the IT systems of Maersk, the world's largest container shipping company. Ports and bookings stopped. Maersk rebuilt its infrastructure in about ten days and estimated the cost at 250 to 300 million dollars.
+H: The malware entered through accounting software used in Ukraine and spread across a flat network in minutes. Maersk reinstalled about 4,000 servers and 45,000 PCs. A single domain controller in Ghana, offline because of a power cut, held the only clean copy needed to rebuild the directory. Staff used manual processes and personal messaging to keep ships moving.
+C: Flat global network with little segmentation; Known patching weaknesses; Recovery made possible by an accidental offline backup; Recovery strength: all-hands effort, clear priorities and open communication with customers
+L: Segment networks so one infection cannot reach everything; Keep offline backups of critical systems, not by luck; Test full-rebuild scenarios; Transparent communication preserves customer trust; Cyber risk is a business continuity risk for logistics
+
+=== Suez Canal Ever Given Blockage Response | Logistics and Supply Chain | Mixed | Egypt | 2021
+AR: قناة السويس، إيفر غيفن، تعطل الملاحة، إدارة الأزمات، اضطراب سلاسل الإمداد
+S: The container ship Ever Given ran aground in the Suez Canal in March 2021 and blocked it for six days. Hundreds of ships waited and global supply chains were delayed for weeks. A salvage operation refloated the ship with dredgers and tugboats at high tide.
+H: The canal authority and a specialist salvage company dredged about 30,000 cubic metres of sand and used more than ten tugs. Shippers had to decide whether to wait or reroute around Africa, adding one to two weeks.
+C: Single chokepoint for a large share of world trade; Very large vessels with little margin in a narrow channel; Successful response: specialist salvage team, parallel dredging and towing, use of tidal windows
+L: Map chokepoints in your supply chain and prepare alternatives; Lean inventories increase exposure to disruption; In a crisis run several solution options in parallel; Decide in advance who is authorised to reroute and at what cost
+
+=== Toyota Supply Chain Resilience after 2011 Earthquake | Logistics and Supply Chain | Success | Japan | 2011-2016
+AR: تويوتا، مرونة سلاسل الإمداد، الموردون، إدارة المخاطر، الكوارث الطبيعية
+S: The 2011 earthquake and tsunami in Japan stopped Toyota's production for weeks because parts from lower-tier suppliers were missing. Toyota then mapped its supply chain in depth and built a database of suppliers and parts. After later earthquakes it recovered much faster.
+H: Toyota discovered it did not know which sub-suppliers made many critical parts. It created a system recording thousands of supplier sites and the parts made there, asked suppliers to hold extra stock of hard-to-replace items or qualify second sites, and standardised some parts across models.
+C: Honest review after the crisis; Visibility below the first tier of suppliers; Targeted buffers for critical parts rather than stock everywhere; Standardised components that can be made in more than one place
+L: Just-in-time needs supply chain visibility to be safe; Know your tier 2 and tier 3 suppliers; Hold strategic buffers only where replacement is slow; Use lessons-learned reviews to change the system, not to blame
+
+=== Amazon Kiva Warehouse Robotics | Logistics and Supply Chain | Success | United States | 2012-2020
+AR: أمازون، روبوتات المستودعات، مراكز التنفيذ، الأتمتة، التجارة الإلكترونية
+S: Amazon bought the robotics company Kiva Systems in 2012 for about 775 million dollars and deployed mobile robots that bring shelves to pickers. The robots cut the time to pick an order and allowed more stock per building.
+H: Amazon introduced the robots gradually into new fulfilment centres, kept manual sites operating, and redesigned the buildings and software around the robots. Hundreds of thousands of robots were in use within a decade.
+C: Proven technology acquired rather than invented from zero; Gradual rollout site by site; Process and building designed around the automation; Stable, high order volume to justify the investment
+L: Automate a stable, well understood process; Roll out automation site by site and measure; Contrast with Webvan, which automated before it had volume; Combine people and robots rather than aiming for full automation at once
+
+=== Walmart Exit from Germany | Retail and E-commerce | Failure | Germany | 1997-2006
+AR: وول مارت ألمانيا، دخول الأسواق، الاختلاف الثقافي، الانسحاب من السوق
+S: Walmart entered Germany in 1997 by acquiring two chains and tried to apply its American model. It never became profitable and sold its 85 stores in 2006 with a loss of about one billion dollars.
+H: German discounters already offered very low prices. Walmart's practices such as greeters, staff chants and bagging groceries felt strange to local customers, and its staff rules conflicted with German labour law and culture. Managers sent from the US did not speak German at first.
+C: Assuming the home model would transfer unchanged; Strong local low-price competitors; Cultural and legal mismatch in staff and customer practices; Acquired stores in poor locations; Too little scale to gain cost advantage
+L: Study local customers, competitors and law before entering; Use local managers and listen to them; Test the format before buying a network; Competitive advantage at home may not exist abroad
+
+=== JC Penney Fair and Square Repositioning | Retail and E-commerce | Failure | United States | 2011-2013
+AR: جي سي بيني، تغيير استراتيجية التسعير، إدارة التغيير، اختبار السوق
+S: A new chief executive from Apple removed coupons and frequent sales at JC Penney in favour of everyday low prices and redesigned the stores as boutiques. Sales fell by about 25 percent in a year and he was dismissed after 17 months.
+H: The change was introduced in all stores at once without customer testing. Core customers who enjoyed hunting for discounts left. The company lost close to a billion dollars in the year and later brought coupons back.
+C: No pilot or market test of a radical change; Leader's past success in a different business applied without evidence; Existing customers' motivations misunderstood; All changes made simultaneously; Dissent inside the company discouraged
+L: Test major customer-facing changes on a few stores first; Do not confuse what customers say is logical with how they behave; Change in stages so effects can be measured and reversed; Experience from another industry needs validation
+
+=== Starbucks Australia Expansion | Retail and E-commerce | Failure | Australia | 2000-2008
+AR: ستاربكس أستراليا، التوسع السريع، ثقافة القهوة المحلية، إغلاق الفروع
+S: Starbucks opened about 84 stores in Australia in a few years and in 2008 closed 61 of them after accumulated losses of over 100 million dollars.
+H: Australia already had a strong independent café culture with espresso drinks that locals preferred. Starbucks expanded quickly, including in suburbs, with a menu and prices designed for other markets. Customers did not see a reason to switch.
+C: Expansion faster than brand acceptance; Product not adapted to local taste; Higher prices than established local cafés; Underestimating existing competition
+L: Grow at the speed customers adopt you; Adapt product and price to the local market; A strong global brand does not replace local research; Close and refocus early when evidence is clear
+
+=== Alibaba Singles Day Scaling | Retail and E-commerce | Success | China | 2009-2019
+AR: علي بابا، يوم العزاب، مواسم التخفيضات، تحمل الضغط العالي، اختبارات الأداء
+S: Alibaba turned 11 November into the world's largest online shopping day. Its platforms handled hundreds of thousands of orders per second at peak, after early years in which systems and deliveries were overwhelmed.
+H: After overloads in the early events, Alibaba built its own cloud and database technology, ran full-scale stress tests on the live system months before each event, and coordinated logistics partners through a shared data platform to forecast parcel volumes.
+C: Learning from each year's failure; Full-volume stress testing in production; Capacity planning with logistics partners; Freeze of risky changes before the peak; War room with clear decision rights during the event
+L: Rehearse peak events at real scale; Share forecasts with logistics partners; Freeze changes before the peak; Treat every peak as a project with a review afterwards
+
+=== Toyota Production System | Manufacturing and Automotive | Success | Japan | 1950s-1980s
+AR: نظام تويوتا للإنتاج، التصنيع الرشيق، كايزن، الإنتاج في الوقت المحدد، الجودة من المصدر
+S: Toyota developed a production system based on eliminating waste, producing just in time and stopping the line when a defect appears. It gave Toyota higher quality and productivity than competitors and became the basis of lean management worldwide.
+H: With little capital after the war, Toyota could not afford large inventories. Engineers led by Taiichi Ohno introduced pull production with kanban cards, quick changeovers, standard work and continuous improvement by workers.
+C: Constraint turned into method; Respect for workers' ability to solve problems; Defects made visible immediately; Decades of consistent leadership; Close long-term relations with suppliers
+L: Make problems visible instead of hiding them with inventory; Give the people doing the work authority to stop and fix; Improve continuously in small steps; Lean is a management system, not a toolkit
+
+=== NUMMI Joint Venture of GM and Toyota | Manufacturing and Automotive | Success | United States | 1984-2010
+AR: نومي، جنرال موتورز وتويوتا، تغيير ثقافة العمل، الجودة، مشروع مشترك
+S: General Motors and Toyota reopened a closed GM plant in Fremont, California, known for poor quality and absenteeism. With largely the same workforce and Toyota's management system it became one of the best plants in the United States within about a year.
+H: Toyota sent workers to Japan for training, introduced teams, standard work and the right to stop the line. Absenteeism fell from around 20 percent to a few percent. GM struggled for years to copy the result in its other plants.
+C: Management system changed while people stayed the same; Trust built with the union; Training before start; Workers given responsibility for quality
+L: Poor performance is usually a system problem, not a people problem; Change behaviour first and culture follows; A successful pilot does not spread by itself, it needs deliberate rollout and leadership support
+
+=== Tesla Model 3 Production Ramp | Manufacturing and Automotive | Mixed | United States | 2017-2018
+AR: تسلا موديل 3، زيادة الإنتاج، الأتمتة المفرطة، خط الإنتاج، جحيم الإنتاج
+S: Tesla planned to reach 5,000 Model 3 cars per week by the end of 2017 using a highly automated factory. It reached that rate about six months late, in mid-2018, after removing part of the automation and adding a manual assembly line in a tent.
+H: Robots were installed for tasks that were hard to automate, such as handling flexible parts, and battery module production was a bottleneck. The chief executive later said excessive automation was a mistake and that humans were underrated. Once stabilised, the Model 3 became one of the best-selling electric cars.
+C: Automation of an unproven process; Skipping the usual pre-production tooling stage to save time; Public targets that were very aggressive; Recovery through rapid problem solving and willingness to simplify
+L: Stabilise the process before automating it; Ramp-up curves are slower than plans assume; Announcing aggressive public dates adds pressure; Fast learning loops can rescue a troubled launch
+
+=== Samsung Galaxy Note 7 Recall | Manufacturing and Automotive | Failure | South Korea | 2016
+AR: سامسونج نوت 7، سحب المنتج، عيوب البطارية، ضغط موعد الإطلاق، الجودة
+S: Samsung launched the Galaxy Note 7 in August 2016. Batteries overheated and caught fire. Samsung recalled about 2.5 million phones, shipped replacements that also failed, and then ended the product. The cost was estimated at more than 5 billion dollars.
+H: The phone packed a larger battery into a thin body. Batteries from the first supplier had a design flaw and batteries from the second supplier had manufacturing defects. The replacement was released quickly before root causes were fully established.
+C: Aggressive design with little margin in the battery; Schedule pressure to launch before a competitor; Root cause analysis closed too early; Supplier quality not verified deeply enough
+L: Do not shorten validation to beat a competitor; Confirm root cause before shipping a fix; Safety margins in design are part of quality; Samsung later added a multi-point battery check and independent review
+
+=== Tata Nano | Manufacturing and Automotive | Failure | India | 2008-2018
+AR: تاتا نانو، أرخص سيارة، تموضع المنتج، التسويق، نقل المصنع
+S: Tata Motors launched the Nano as the world's cheapest car, at about one lakh rupees. Engineering was innovative, but sales stayed far below the plant capacity of 250,000 cars a year and production ended in 2018.
+H: Protests over land forced Tata to move the factory from West Bengal to Gujarat, delaying launch. Early cars had some fire incidents. Most importantly, positioning the car as the cheapest made it unattractive to buyers who see a car as a status symbol.
+C: Positioning around cheapness rather than aspiration; Factory relocation and delay; Safety perception; Target customers lacked easy financing; Cost focus removed features buyers valued
+L: Technical success is not market success; Test positioning with the target customer; Secure land and community acceptance before committing a plant; Understand the emotional reasons behind a purchase
+
+=== Volkswagen Diesel Emissions Scandal | Manufacturing and Automotive | Failure | Germany | 2006-2015
+AR: فولكس فاجن، فضيحة الانبعاثات، الأهداف غير الواقعية، أخلاقيات المشروع، الحوكمة
+S: Volkswagen installed software in about 11 million diesel cars that detected emissions tests and reduced emissions only during the test. The fraud was exposed in 2015 and cost the company more than 30 billion dollars in fines, recalls and settlements.
+H: Engineers could not meet strict US emission limits within the cost and performance targets set for the engine. Rather than report that the target was unreachable, a defeat device was used. The culture discouraged bringing bad news to senior management.
+C: Targets that could not be met legally within constraints; Fear-based culture that punished failure; Weak internal controls and ethics oversight; Long-lasting concealment
+L: An unreachable target must be escalated, not hidden; Leaders need to hear bad news safely; Ethics and compliance are project constraints like cost and time; Short-term success built on concealment destroys far more value later
+
+=== Equifax Data Breach | Cybersecurity | Failure | United States | 2017
+AR: إكويفاكس، اختراق البيانات، تحديثات الأمان، إدارة الثغرات، جرد الأصول
+S: Attackers stole personal data of about 147 million people from the credit bureau Equifax in 2017. They entered through a web application vulnerability for which a patch had been available for about two months.
+H: The security alert was circulated internally but the affected system was not identified or patched, and a scan failed to find it. Attackers stayed in the network for more than two months, helped by an expired certificate on a monitoring device. Public disclosure was slow and badly handled. Settlements cost at least 575 million dollars.
+C: No complete inventory of systems and owners; Patch process that relied on individuals with no verification; Monitoring tool inoperative because of an expired certificate; Flat access to sensitive databases; Poor incident communication
+L: Maintain an asset inventory with named owners; Verify that critical patches were actually applied; Monitor the monitoring tools; Segment sensitive data; Prepare breach communication in advance
+
+=== Target Payment Card Breach | Cybersecurity | Failure | United States | 2013
+AR: تارجت، سرقة بيانات البطاقات، مخاطر الموردين، نقاط البيع، تجاهل التنبيهات
+S: During the 2013 holiday season attackers stole about 40 million payment card numbers and personal data of up to 70 million customers from Target's US stores.
+H: The attackers used credentials stolen from a heating and air-conditioning contractor to enter Target's network, then moved to the point-of-sale systems and installed malware. Target's security tools raised alerts, but they were not acted upon. The chief executive and chief information officer left the company.
+C: Vendor access not isolated from payment systems; Alerts not escalated; Weak network segmentation; Peak season with high pressure on operations
+L: Limit and monitor third-party access; An alert without a response process is useless; Segment payment systems; Include suppliers in security risk assessments
+
+=== CrowdStrike Faulty Update Outage | Cybersecurity | Failure | Global | 2024
+AR: كراودسترايك، تحديث معيب، تعطل الأنظمة عالميًا، إدارة الإصدارات، الطرح التدريجي
+S: On 19 July 2024 a faulty configuration update to CrowdStrike's security software crashed about 8.5 million Windows computers worldwide. Airlines, banks, hospitals and broadcasters were disrupted, and many machines needed manual repair.
+H: The content update was pushed to all customers at once. A validation tool missed a defect, and the software on each machine crashed when it read the file. The company withdrew the update within about 80 minutes, but affected machines had to be restarted in a recovery mode one by one.
+C: Update released globally without staged rollout; Testing gap for this type of content update; Software running at the deepest level of the operating system; Customers had no control over update timing
+L: Roll out every change in stages, including small configuration changes; Test with the real client before release; Give customers control over when updates apply; Plan recovery for the failure of your own security tools
+
+=== Year 2000 Remediation Programme | Cybersecurity | Success | Global | 1995-2000
+AR: مشكلة عام 2000، Y2K، معالجة الأنظمة، إدارة برنامج عالمي، الموعد النهائي الثابت
+S: Many computer systems stored years with two digits and could have failed on 1 January 2000. Governments and companies spent an estimated 300 billion dollars or more worldwide to find and fix the problem. The date passed with only minor incidents.
+H: Organisations created inventories of all systems, ranked them by criticality, fixed or replaced them, tested them with simulated dates and prepared contingency plans and command centres for the rollover night.
+C: Immovable deadline understood by everyone; Executive and government sponsorship; Systematic inventory and prioritisation; Extensive testing and contingency planning; Sharing of information between organisations
+L: A fixed deadline forces prioritisation by criticality; Inventory is the foundation of any remediation programme; Success in risk prevention looks like nothing happened, so document the value; Contingency planning is part of the project
+
+=== Saudi Aramco Recovery from Shamoon Attack | Cybersecurity | Mixed | Saudi Arabia | 2012
+AR: أرامكو السعودية، هجوم شمعون، استعادة الأنظمة، فصل الشبكات، استمرارية الأعمال
+S: In August 2012 the Shamoon malware wiped data on about 30,000 or more workstations at Saudi Aramco. Oil production continued because production systems were on separate networks, and the company restored its office network in roughly two weeks.
+H: The attack was timed for a holiday period when many staff were away. Aramco disconnected its systems from the internet, replaced hard drives on a very large scale, and used manual and paper processes for some business activities during recovery.
+C: Office and industrial networks were separated, which protected production; Rapid isolation decision; Large-scale recovery logistics; Weakness: malware spread widely across office computers
+L: Separating operational technology from office IT limits damage; Attackers choose holidays and weekends, so plan coverage; Recovery depends on logistics and spare hardware, not only software; Practise working manually

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof Slides</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
+<style>
+  :root { --bg: #0b0b0e; --card: #141218; --line: #2b2530; --ink: #f4f4f6; --muted: #a39fa8; --accent: #e5202c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+  .hint { max-width: 1280px; margin: 24px auto 0; color: var(--muted); font-size: 14px; text-align: center; }
+  /* كل شريحة بمقاس 16:9 لتصويرها مباشرة */
+  .slide { width: 1280px; height: 720px; margin: 32px auto; padding: 44px 56px; background: var(--card);
+           border: 1px solid var(--line); border-radius: 20px; display: flex; flex-direction: column; gap: 18px; overflow: hidden; }
+  header { display: flex; align-items: center; gap: 20px; }
+  .tag { background: var(--accent); color: #fff; font-weight: 700; font-size: 20px; padding: 8px 16px; border-radius: 10px; white-space: nowrap; }
+  .titles { display: flex; align-items: baseline; justify-content: space-between; flex: 1; gap: 24px; }
+  h1 { margin: 0; font-size: 34px; font-weight: 700; }
+  h2 { margin: 0; font-size: 26px; font-weight: 600; color: var(--muted); }
+  .what { margin: 0; font-size: 21px; color: #d8d5dc; }
+  .editor { flex: 1; min-height: 0; background: #0d1117; border: 1px solid #30363d; border-radius: 14px; display: flex; flex-direction: column; overflow: hidden; }
+  .tab { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #30363d; background: #161b22; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; } .r { background: #ff5f57; } .y { background: #febc2e; } .g { background: #28c840; }
+  .file { margin-left: 10px; color: #8b949e; font: 14px 'JetBrains Mono', monospace; }
+  .lines { flex: 1; min-height: 0; padding: 14px 0; overflow: hidden; font: 16.5px/1.42 'JetBrains Mono', ui-monospace, monospace; font-variant-ligatures: none; }
+  /* جمل عربية داخل سطر كود إنجليزي: تُعزل لتبقى بترتيبها الصحيح */
+  .code bdi { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: 0.94em; }
+  .row, .gap { display: flex; white-space: pre; }
+  .ln { width: 62px; flex: none; padding-right: 18px; text-align: right; color: #6e7681; user-select: none; }
+  .code code { background: none !important; padding: 0 !important; font: inherit; }
+  .gap .code { color: #6e7681; padding-left: 4px; }
+  .gap { line-height: 1; }
+  /* شرائح الصور: لقطة واحدة كبيرة أو لقطتان جنبًا إلى جنب */
+  .shots { flex: 1; min-height: 0; display: flex; gap: 22px; align-items: center; justify-content: center; }
+  figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; min-width: 0; }
+  .shots.n2 figure { flex: 1; }
+  figure img { display: block; max-width: 100%; object-fit: contain; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 12px 40px rgba(0,0,0,.45); }
+  .shots.n1 figure img { max-height: 460px; }
+  /* سؤال المستخدم فوق لقطة الإجابة (اللقطة مقصوصة فلا يظهر فيها العنوان) */
+  .question { align-self: flex-end; max-width: 80%; padding: 12px 18px; border-radius: 14px 14px 4px 14px;
+              background: #2a1a1e; border: 1px solid #5a2a32; font-size: 19px; }
+  .question span { display: block; margin-bottom: 2px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .shots.n2 figure img { max-height: 500px; }
+  figcaption { color: var(--muted); font-size: 17px; font-weight: 600; }
+
+  /* النسخة البيضاء: خلفية وبطاقات فاتحة، ومحرر كود فاتح */
+  :root { --bg: #f3f1f2; --card: #ffffff; --line: #e6e1e3; --ink: #17151a; --muted: #6b6570; --accent: #e5202c; }
+  .what { color: #3a353d; }
+  .editor { background: #ffffff; border-color: #d0d7de; }
+  .tab { background: #f6f8fa; border-bottom-color: #d0d7de; }
+  .file { color: #57606a; }
+  .ln, .gap .code { color: #8c959f; }
+  figure img { box-shadow: 0 10px 30px rgba(20, 10, 15, .12); }
+  .question { background: #fff1f2; border-color: #f3c6cb; }
+</style>
+</head>
+<body>
+<p class="hint" dir="rtl">قسم الإثبات بالترتيب: Sign Up &amp; Login ← كوده ← AI Chat with Sources ← الأكواد الثلاثة ← Arabic &amp; English. كل شريحة 1280×720 (16:9).</p>
+<section class="slide">
+  <header>
+    <div class="tag">Feature 1</div>
+    <div class="titles"><h1>Sign Up &amp; Login</h1><h2 dir="rtl">إنشاء حساب وتسجيل الدخول</h2></div>
+  </header>
+  <p class="what" dir="rtl">كل مستخدم له حساب خاص ومحادثات محفوظة لا يراها غيره.</p>
+  <div class="shots n2"><figure><img src="screenshots/signup-en-form-light.png" alt="Sign up"><figcaption dir="auto">Sign up</figcaption></figure><figure><img src="screenshots/login-en-form-light.png" alt="Log in"><figcaption dir="auto">Log in</figcaption></figure></div>
+</section>
+<section class="slide">
+  <header>
+    <div class="tag">Code</div>
+    <div class="titles"><h1>Log In Securely</h1><h2 dir="rtl">كود تسجيل الدخول</h2></div>
+  </header>
+  <p class="what" dir="rtl">يتحقق من كلمة المرور المشفّرة (scrypt)، ويرفض برسالة موحدة، ثم يصدر جلسة في كوكي آمن.</p>
+  <div class="editor">
+    <div class="tab"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="file">artifacts/api-server/python/auth.py</span></div>
+    <div class="lines"><div class="row"><span class="ln">257</span><span class="code"><code class="language-python">@router.post(&quot;/auth/login&quot;)</code></span></div>
+<div class="row"><span class="ln">258</span><span class="code"><code class="language-python">async def login(request: Request, response: Response) -&gt; Response:</code></span></div>
+<div class="gap"><span class="ln"></span><span class="code">⋮</span></div>
+<div class="row"><span class="ln">271</span><span class="code"><code class="language-python">    password = body.get(&quot;password&quot;, &quot;&quot;)</code></span></div>
+<div class="row"><span class="ln">272</span><span class="code"><code class="language-python">    if not isinstance(password, str) or not password:</code></span></div>
+<div class="row"><span class="ln">273</span><span class="code"><code class="language-python">        return _error(400, &quot;INVALID_INPUT&quot;, &quot;Enter an email address and password.&quot;)</code></span></div>
+<div class="row"><span class="ln">274</span><span class="code"><code class="language-python">    with connection() as conn:</code></span></div>
+<div class="row"><span class="ln">275</span><span class="code"><code class="language-python">        user = conn.execute(</code></span></div>
+<div class="row"><span class="ln">276</span><span class="code"><code class="language-python">            &quot;SELECT id, email, phone, password_hash, password_salt FROM users WHERE email = %s LIMIT 1&quot;,</code></span></div>
+<div class="row"><span class="ln">277</span><span class="code"><code class="language-python">            (raw_email,),</code></span></div>
+<div class="row"><span class="ln">278</span><span class="code"><code class="language-python">        ).fetchone()</code></span></div>
+<div class="row"><span class="ln">279</span><span class="code"><code class="language-python">    if not user or not verify_password(password, user[&quot;password_salt&quot;], user[&quot;password_hash&quot;]):</code></span></div>
+<div class="row"><span class="ln">280</span><span class="code"><code class="language-python">        return _error(401, &quot;INVALID_CREDENTIALS&quot;, &quot;Email or password is incorrect.&quot;)</code></span></div>
+<div class="row"><span class="ln">281</span><span class="code"><code class="language-python">    token = _issue_session(str(user[&quot;id&quot;]))</code></span></div>
+<div class="row"><span class="ln">282</span><span class="code"><code class="language-python">    result = JSONResponse(content={&quot;user&quot;: {&quot;id&quot;: str(user[&quot;id&quot;]), &quot;email&quot;: user[&quot;email&quot;], &quot;phone&quot;: user[&quot;phone&quot;]}})</code></span></div>
+<div class="row"><span class="ln">283</span><span class="code"><code class="language-python">    _set_cookie(request, result, token)</code></span></div>
+<div class="row"><span class="ln">284</span><span class="code"><code class="language-python">    return result</code></span></div></div>
+  </div>
+</section>
+<section class="slide">
+  <header>
+    <div class="tag">Feature 2</div>
+    <div class="titles"><h1>AI Chat with Sources (RAG)</h1><h2 dir="rtl">محادثة ذكية مدعومة بالمصادر</h2></div>
+  </header>
+  <p class="what" dir="rtl">سؤال حقيقي وإجابته من المستشار، وتحتها المصادر التي استند إليها (Informed by).</p>
+  <div class="question"><span>Question</span>How should I build a risk register for a hospital records migration project?</div>
+  <div class="shots n1"><figure><img src="screenshots/chat-sources-crop-light.png" alt="AI Chat with Sources (RAG)"></figure></div>
+</section>
+<section class="slide">
+  <header>
+    <div class="tag">Code 1</div>
+    <div class="titles"><h1>Turn Text into Numbers</h1><h2 dir="rtl">بناء قاعدة المعرفة</h2></div>
+  </header>
+  <p class="what" dir="rtl">يحوّل كل جزء من المراجع إلى متجه أرقام (Embedding) ويخزّنها في FAISS للبحث فيها.</p>
+  <div class="editor">
+    <div class="tab"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="file">artifacts/api-server/python/rag.py</span></div>
+    <div class="lines"><div class="row"><span class="ln">52</span><span class="code"><code class="language-python">class LocalEmbeddings(Embeddings):</code></span></div>
+<div class="gap"><span class="ln"></span><span class="code">⋮</span></div>
+<div class="row"><span class="ln">60</span><span class="code"><code class="language-python">    def __init__(self, model_name: str, batch_size: int = 256) -&gt; None:</code></span></div>
+<div class="row"><span class="ln">61</span><span class="code"><code class="language-python">        self._model = TextEmbedding(model_name=model_name, max_length=512)</code></span></div>
+<div class="row"><span class="ln">62</span><span class="code"><code class="language-python">        self._batch_size = batch_size</code></span></div>
+<div class="row"><span class="ln">63</span><span class="code"><code class="language-python"> </code></span></div>
+<div class="row"><span class="ln">64</span><span class="code"><code class="language-python">    def embed_documents(self, texts: list[str]) -&gt; list[list[float]]:</code></span></div>
+<div class="row"><span class="ln">65</span><span class="code"><code class="language-python">        &quot;&quot;&quot;متجه لكل مقطع من ملفات المعرفة.&quot;&quot;&quot;</code></span></div>
+<div class="row"><span class="ln">66</span><span class="code"><code class="language-python">        return [vector.tolist() for vector in self._model.embed(texts, batch_size=self._batch_size)]</code></span></div>
+<div class="row"><span class="ln">67</span><span class="code"><code class="language-python"> </code></span></div>
+<div class="row"><span class="ln">68</span><span class="code"><code class="language-python">    def embed_query(self, text: str) -&gt; list[float]:</code></span></div>
+<div class="row"><span class="ln">69</span><span class="code"><code class="language-python">        &quot;&quot;&quot;متجه لسؤال المستخدم (النموذج قد يعامل الأسئلة بشكل مختلف قليلًا عن المستندات).&quot;&quot;&quot;</code></span></div>
+<div class="row"><span class="ln">70</span><span class="code"><code class="language-python">        return next(iter(self._model.query_embed(text, batch_size=self._batch_size))).tolist()</code></span></div>
+<div class="gap"><span class="ln"></span><span class="code">⋮</span></div>
+<div class="row"><span class="ln">257</span><span class="code"><code class="language-python">chunks = _load_corpus(files)</code></span></div>
+<div class="row"><span class="ln">258</span><span class="code"><code class="language-python">try:</code></span></div>
+<div class="row"><span class="ln">259</span><span class="code"><code class="language-python">    store = FAISS.from_documents(chunks, embeddings)</code></span></div>
+<div class="row"><span class="ln">260</span><span class="code"><code class="language-python">    _INDEX_DIR.mkdir(parents=True, exist_ok=True)</code></span></div>
+<div class="row"><span class="ln">261</span><span class="code"><code class="language-python">    store.save_local(str(_INDEX_DIR))</code></span></div></div>
+  </div>
+</section>
+<section class="slide">
+  <header>
+    <div class="tag">Code 2</div>
+    <div class="titles"><h1>Find the Right Parts</h1><h2 dir="rtl">البحث عن المعلومة المناسبة</h2></div>
+  </header>
+  <p class="what" dir="rtl">يجيب أقرب 5 أجزاء من المراجع لسؤال المستخدم، مع ضمان وجود أقرب دليلين أساسيين.</p>
+  <div class="editor">
+    <div class="tab"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="file">artifacts/api-server/python/rag.py</span></div>
+    <div class="lines"><div class="row"><span class="ln">289</span><span class="code"><code class="language-python">def retrieve(query: str, limit: int = 5) -&gt; list[Document]:</code></span></div>
+<div class="gap"><span class="ln"></span><span class="code">⋮</span></div>
+<div class="row"><span class="ln">303</span><span class="code"><code class="language-python">    guides: list[tuple[Document, float]] = []</code></span></div>
+<div class="row"><span class="ln">304</span><span class="code"><code class="language-python">    for doc, score in ensure_guide_index().similarity_search_with_score(query, k=_GUIDE_RESULTS * 4):</code></span></div>
+<div class="row"><span class="ln">305</span><span class="code"><code class="language-python">        if len(guides) &lt; min(_GUIDE_RESULTS, limit) and all(</code></span></div>
+<div class="row"><span class="ln">306</span><span class="code"><code class="language-python">            doc.metadata.get(&quot;source&quot;) != kept.metadata.get(&quot;source&quot;) for kept, _ in guides</code></span></div>
+<div class="row"><span class="ln">307</span><span class="code"><code class="language-python">        ):</code></span></div>
+<div class="row"><span class="ln">308</span><span class="code"><code class="language-python">            guides.append((doc, score))</code></span></div>
+<div class="row"><span class="ln">309</span><span class="code"><code class="language-python">    corpus = ensure_index().similarity_search_with_score(query, k=limit)</code></span></div>
+<div class="row"><span class="ln">310</span><span class="code"><code class="language-python">    picked: list[tuple[Document, float]] = []</code></span></div>
+<div class="row"><span class="ln">311</span><span class="code"><code class="language-python">    seen: set[tuple[str, Any]] = set()</code></span></div>
+<div class="row"><span class="ln">312</span><span class="code"><code class="language-python">    # الأدلة أولًا لضمان دخولها، ثم أقرب مقاطع الفهرس الكامل حتى نصل للعدد المطلوب.</code></span></div>
+<div class="row"><span class="ln">313</span><span class="code"><code class="language-python">    for doc, score in [*guides, *corpus]:</code></span></div>
+<div class="row"><span class="ln">314</span><span class="code"><code class="language-python">        key = (doc.metadata.get(&quot;source&quot;, &quot;&quot;), doc.metadata.get(&quot;start_index&quot;))</code></span></div>
+<div class="row"><span class="ln">315</span><span class="code"><code class="language-python">        if key not in seen and len(picked) &lt; limit:</code></span></div>
+<div class="row"><span class="ln">316</span><span class="code"><code class="language-python">            seen.add(key)</code></span></div>
+<div class="row"><span class="ln">317</span><span class="code"><code class="language-python">            picked.append((doc, score))</code></span></div>
+<div class="row"><span class="ln">318</span><span class="code"><code class="language-python">    return [doc for doc, _score in sorted(picked, key=lambda item: item[1])]</code></span></div></div>
+  </div>
+</section>
+<section class="slide">
+  <header>
+    <div class="tag">Code 3</div>
+    <div class="titles"><h1>AI Writes the Answer</h1><h2 dir="rtl">توليد الإجابة بالذكاء الاصطناعي</h2></div>
+  </header>
+  <p class="what" dir="rtl">يرسل الأجزاء المسترجعة مع السؤال إلى النموذج اللغوي ليكتب الإجابة منها.</p>
+  <div class="editor">
+    <div class="tab"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="file">artifacts/api-server/python/rag.py</span></div>
+    <div class="lines"><div class="row"><span class="ln">411</span><span class="code"><code class="language-python">matches = retrieve(context_query, limit=5)</code></span></div>
+<div class="row"><span class="ln">412</span><span class="code"><code class="language-python">references = &quot;\n\n&quot;.join(</code></span></div>
+<div class="row"><span class="ln">413</span><span class="code"><code class="language-python">    f&quot;[{number}] {doc.metadata.get(&#x27;title&#x27;, &#x27;Project-management reference&#x27;)} &quot;</code></span></div>
+<div class="row"><span class="ln">414</span><span class="code"><code class="language-python">    f&quot;({doc.metadata.get(&#x27;category&#x27;, &#x27;Project Management&#x27;)})\n{doc.page_content}&quot;</code></span></div>
+<div class="row"><span class="ln">415</span><span class="code"><code class="language-python">    for number, doc in enumerate(matches, start=1)</code></span></div>
+<div class="row"><span class="ln">416</span><span class="code"><code class="language-python">)</code></span></div>
+<div class="gap"><span class="ln"></span><span class="code">⋮</span></div>
+<div class="row"><span class="ln">418</span><span class="code"><code class="language-python">    model = ChatModel(</code></span></div>
+<div class="gap"><span class="ln"></span><span class="code">⋮</span></div>
+<div class="row"><span class="ln">420</span><span class="code"><code class="language-python">        model=os.environ.get(&quot;LLM_MODEL&quot;, &quot;&quot;).strip() or _DEFAULT_MODEL,</code></span></div>
+<div class="row"><span class="ln">421</span><span class="code"><code class="language-python">        api_key=api_key,</code></span></div>
+<div class="row"><span class="ln">422</span><span class="code"><code class="language-python">        max_tokens=8192,</code></span></div>
+<div class="row"><span class="ln">423</span><span class="code"><code class="language-python">    )</code></span></div>
+<div class="gap"><span class="ln"></span><span class="code">⋮</span></div>
+<div class="row"><span class="ln">425</span><span class="code"><code class="language-python">    inputs = {</code></span></div>
+<div class="row"><span class="ln">426</span><span class="code"><code class="language-python">        &quot;references&quot;: references,</code></span></div>
+<div class="row"><span class="ln">427</span><span class="code"><code class="language-python">        &quot;history&quot;: recent_history[-12:],</code></span></div>
+<div class="row"><span class="ln">428</span><span class="code"><code class="language-python">        &quot;prompt&quot;: prompt.strip(),</code></span></div>
+<div class="row"><span class="ln">429</span><span class="code"><code class="language-python">    }</code></span></div>
+<div class="row"><span class="ln">430</span><span class="code"><code class="language-python">    chain = _ADVISOR_PROMPT | model</code></span></div>
+<div class="gap"><span class="ln"></span><span class="code">⋮</span></div>
+<div class="row"><span class="ln">435</span><span class="code"><code class="language-python">        async for chunk in chain.astream(inputs):</code></span></div></div>
+  </div>
+</section>
+<section class="slide">
+  <header>
+    <div class="tag">Feature 3</div>
+    <div class="titles"><h1>Arabic &amp; English</h1><h2 dir="rtl">عربي وإنجليزي</h2></div>
+  </header>
+  <p class="what" dir="rtl">نفس الصفحة باللغتين؛ الواجهة تنقلب تلقائيًا من اليمين لليسار في العربي.</p>
+  <div class="shots n2"><figure><img src="screenshots/home-en-crop-light.png" alt="English"><figcaption dir="auto">English</figcaption></figure><figure><img src="screenshots/home-ar-crop-light.png" alt="العربية"><figcaption dir="auto">العربية</figcaption></figure></div>
+</section>
+<script>
+document.querySelectorAll('code.language-python').forEach(el => hljs.highlightElement(el));
+// لف كل جملة عربية (مع ما بداخلها من كلمات إنجليزية ورموز) في <bdi dir="rtl">.
+const arabicRun = /[\u0600-\u06FF][^"#\n]*[\u0600-\u06FF)\]]\.?|[\u0600-\u06FF]\.?/g;
+document.querySelectorAll('.code').forEach(line => {
+  const walker = document.createTreeWalker(line, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) if (/[\u0600-\u06FF]/.test(walker.currentNode.nodeValue)) nodes.push(walker.currentNode);
+  nodes.forEach(node => {
+    const html = node.nodeValue.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))
+      .replace(arabicRun, run => `<bdi dir="rtl">${run}</bdi>`);
+    const span = document.createElement('span');
+    span.innerHTML = html;
+    node.replaceWith(...span.childNodes);
+  });
+});
+// تصغير خط الكود تدريجيًا حتى تتسع كل الأسطر داخل الشريحة (بعد تحميل الخطوط).
+document.fonts.ready.then(() => document.querySelectorAll('.lines').forEach(box => {
+  let size = 16.5;
+  while ((box.scrollHeight > box.clientHeight || box.scrollWidth > box.clientWidth) && size > 11) {
+    size -= 0.5;
+    box.style.fontSize = size + 'px';
+  }
+}));
+</script>
+</body>
+</html>

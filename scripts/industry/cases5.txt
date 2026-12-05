@@ -1,0 +1,181 @@
+=== Flint Water Crisis | Utilities, Water and Renewables | Failure | United States | 2014-2016
+AR: أزمة مياه فلينت، جودة المياه، خفض التكاليف، تجاهل الشكاوى، الصحة العامة
+S: To save money, the city of Flint, Michigan changed its water source in 2014. The new water was corrosive and was not treated to protect pipes, so lead entered the drinking water of about 100,000 people.
+H: The change was decided by state-appointed emergency managers focused on cost. The treatment plant was not ready and corrosion control, costing little per day, was not added. Residents complained about colour and smell for months, and officials said the water was safe until independent researchers proved otherwise.
+C: Cost saving without technical risk assessment; Missing corrosion control; Complaints and data dismissed; Decision makers not accountable to residents
+L: Assess technical and health risks of any change to an essential service; Small savings can create enormous liabilities; Take user complaints seriously and test independently; Manage change in utilities with formal procedures
+
+=== Kemper County Clean Coal Plant | Utilities, Water and Renewables | Failure | United States | 2010-2017
+AR: محطة كمبر، الفحم النظيف، تقنية غير مثبتة على نطاق واسع، تجاوز التكلفة
+S: The Kemper power plant in Mississippi was to turn lignite into gas and capture carbon dioxide. Its cost rose from about 2.4 billion dollars to about 7.5 billion, it ran years late, and in 2017 the owner gave up the gasification and ran the plant on natural gas.
+H: The technology had worked only at small scale. Construction began with engineering incomplete, quantities of pipe and steel were underestimated, and start-up revealed design problems. Cheap natural gas removed the economic case.
+C: Scaling up an unproven technology in one step; Construction before engineering was complete; Underestimated quantities; Market change
+L: Scale new technology in stages; Finish engineering before construction; Revisit the business case when markets change; Know when to stop
+
+=== Hornsdale Power Reserve | Utilities, Water and Renewables | Success | Australia | 2017
+AR: بطارية هورنسديل، تخزين الطاقة، إنجاز سريع، استقرار الشبكة الكهربائية
+S: After a state-wide blackout, South Australia ordered what was then the world's largest lithium-ion battery, 100 megawatts, next to a wind farm. It was delivered within the promised 100 days and reduced grid stabilisation costs.
+H: The supplier publicly promised to deliver in 100 days from contract or provide it free. The project used standard modular battery units, a site with an existing grid connection, and a clear contract with the government.
+C: Modular standard product; Site with grid connection ready; Clear scope and a public commitment; Strong government sponsor
+L: Modular technology allows fast delivery; Choose sites that remove the long-lead items; A simple contract with clear outcomes speeds decisions; Demonstration projects can change a market
+
+=== Noor Ouarzazate Solar Complex | Utilities, Water and Renewables | Success | Morocco | 2013-2018
+AR: مجمع نور ورزازات، الطاقة الشمسية المركزة، تمويل دولي، الطاقة المتجددة في المغرب
+S: Morocco built one of the world's largest concentrated solar power complexes near Ouarzazate, about 580 megawatts in four phases, with thermal storage that supplies electricity after sunset.
+H: A dedicated national agency managed the programme and tendered each phase competitively to private developers. International development banks provided low-cost finance. Phases used different technologies, with lessons carried forward. The cost of this technology later proved higher than photovoltaic panels.
+C: Dedicated agency with a clear mandate; Phased development; Concessional finance; Competitive tenders; National strategy for renewables
+L: A dedicated capable owner organisation helps large programmes; Phasing allows learning and price reduction; Blend public finance with private delivery; Technology costs change, so keep options open
+
+=== Three Gorges Dam | Utilities, Water and Renewables | Mixed | China | 1994-2012
+AR: سد الممرات الثلاثة، الطاقة الكهرومائية، إعادة التوطين، الأثر البيئي
+S: The Three Gorges Dam on the Yangtze is the world's largest power station, about 22,500 megawatts. It was completed broadly on schedule and provides flood control and electricity. It required relocating about 1.3 million people and has significant environmental effects.
+H: Construction was organised in three phases over about 17 years with river diversion in stages. Resettlement of towns and villages was a programme as large as the dam itself, and issues such as landslides and sediment need continuing management.
+C: Strong state commitment and funding; Phased construction; Very large social and environmental costs; Long-term operational issues
+L: Resettlement and environment are core scope, not side issues; Evaluate megaprojects on full life-cycle costs and benefits; Phasing manages technical risk; Plan long-term monitoring
+
+=== Sakaka Solar Power Plant | Utilities, Water and Renewables | Success | Saudi Arabia | 2018-2021
+AR: محطة سكاكا للطاقة الشمسية، الطاقة المتجددة في السعودية، مناقصة تنافسية، رؤية 2030
+S: Sakaka in Al-Jouf, 300 megawatts, was the first utility-scale solar plant of Saudi Arabia's national renewable energy programme. The tender in 2018 achieved a price then among the lowest in the world, and the plant was connected to the grid in 2019 and inaugurated in 2021.
+H: The government ran a transparent international tender with a long-term power purchase agreement. A consortium led by a Saudi developer financed, built and operates the plant. Local content requirements were included.
+C: Clear programme and bankable contract; Competitive tender; Experienced developer; Proven photovoltaic technology
+L: Bankable contracts and transparent tenders attract low prices; Start a national programme with a manageable first project; Use proven technology for the first of a series; Build local capability step by step
+
+=== New Coke | Marketing and Product Launch | Failure | United States | 1985
+AR: نيو كوك، كوكاكولا، تغيير المنتج، أبحاث السوق، الارتباط العاطفي بالعلامة
+S: In April 1985 Coca-Cola replaced its formula with a sweeter one that had won blind taste tests with about 200,000 people. Customers protested, and the original returned as Coca-Cola Classic after less than three months.
+H: The research measured taste in single sips but did not ask how people would feel if the original were taken away. The company received thousands of calls a day.
+C: Research answered the wrong question; Emotional attachment to the brand ignored; Old product removed instead of adding a new one; No test market for the replacement decision
+L: Check that research measures the real decision; Customers buy meaning as well as function; Avoid irreversible launches; Quick reversal limited the damage
+
+=== Ford Edsel | Marketing and Product Launch | Failure | United States | 1955-1959
+AR: فورد إدسل، فشل منتج، أبحاث سوق متقادمة، ضجة تسويقية، توقيت الإطلاق
+S: Ford launched the Edsel brand in 1957 after a heavy advertising campaign and expected to sell about 200,000 cars a year. It sold far fewer and was cancelled after about two years, with a loss of about 250 million dollars.
+H: The market research was done years before launch, when medium-priced cars were growing. By 1957 there was a recession and buyers wanted smaller cars. The publicity raised expectations the car could not meet, early cars had quality defects, and the styling was mocked.
+C: Research outdated by launch; Over-hyped campaign; Quality problems; Confusing position among Ford's brands; Recession
+L: Revalidate the market shortly before launch; Do not promise more than the product delivers; Quality at launch is critical; Give each product a clear position
+
+=== Apple iPhone Launch | Marketing and Product Launch | Success | United States | 2005-2007
+AR: آيفون، إطلاق منتج ناجح، التركيز على تجربة المستخدم، السرية، التنازل عن خصائص
+S: Apple announced the iPhone in January 2007 and began selling it in June. It redefined the smartphone and became one of the most successful products in history.
+H: A small secret team worked for about two and a half years. Apple negotiated control over the design and software with one mobile operator. The first version left out several expected features in order to perfect the touch interface, and the demonstration model was barely stable at the announcement.
+C: Clear product vision and decision maker; Focus on a few things done very well; Control of the whole experience; Deliberately limited first scope; Team of the best people
+L: Saying no to features protects quality and date; Integrate hardware, software and partners around the user experience; A public date concentrates effort but adds risk; Release a strong core and extend later
+
+=== Google Glass | Marketing and Product Launch | Failure | United States | 2012-2015
+AR: نظارة غوغل، منتج تجريبي، الخصوصية، غياب حالة استخدام واضحة
+S: Google released Glass, a wearable computer in glasses form, to early users in 2013 at 1,500 dollars. It was withdrawn from consumers in early 2015 and later continued as a tool for businesses.
+H: The device was a prototype released publicly with great publicity. It had short battery life and no clear main use. The camera raised privacy concerns and some venues banned it.
+C: Prototype marketed as a product; No clear problem solved for consumers; Social acceptance and privacy ignored; High price
+L: Separate experiments from product launches; Find the use case first; Consider how non-users react; A failed consumer product may fit a professional niche
+
+=== Amazon Fire Phone | Marketing and Product Launch | Failure | United States | 2014-2015
+AR: هاتف أمازون فاير، فشل منتج، التسعير، خصائص لا يحتاجها العميل
+S: Amazon launched the Fire Phone in 2014 at the price of premium phones. Sales were poor, the price was cut to almost nothing within weeks, and Amazon wrote off about 170 million dollars. The phone was discontinued the next year.
+H: Development focused on features such as a 3D-effect display, reportedly driven by the chief executive. The phone lacked popular apps because it did not use the standard app store, and it mainly made buying from Amazon easier.
+C: Features built for the company, not the customer; Premium price for a newcomer; Weak app ecosystem; Senior leader's preferences unchallenged
+L: Start from customer needs; A newcomer needs a clear advantage or a lower price; Ecosystem matters as much as the device; Create ways to challenge the leader's ideas
+
+=== Quibi | Marketing and Product Launch | Failure | United States | 2018-2020
+AR: كويبي، منصة بث قصيرة، تمويل ضخم، افتراضات غير مختبرة
+S: Quibi raised about 1.75 billion dollars to offer short premium videos for phones. It launched in April 2020 and announced its closure about six months later.
+H: The founders were respected executives who relied on their judgement that people wanted paid short shows on the move. The service launched during lockdowns when few people commuted, could not be watched on a television at first, and did not allow sharing clips. Free short video was abundant.
+C: Core assumption never tested with a small launch; Large spending before evidence of demand; Product restrictions against user habits; Bad timing
+L: Test the riskiest assumption cheaply first; Funding and reputation do not replace market evidence; Let users share and use the product their way; Stage investment with evidence
+
+=== Nintendo Wii | Marketing and Product Launch | Success | Japan | 2003-2006
+AR: نينتندو وي، استراتيجية المحيط الأزرق، جمهور جديد، ابتكار منخفض التكلفة
+S: Nintendo's Wii, launched in 2006, used a motion controller and simple games to attract families and people who did not play video games. It sold more than 100 million units and outsold more powerful rivals.
+H: Nintendo chose not to compete on graphics. It used inexpensive, proven components, so the console was cheap and profitable from the first day, and bundled a sports game that showed the idea immediately.
+C: Different target customers from competitors; Simple and intuitive idea; Proven low-cost technology; Product that demonstrated itself
+L: Competing on a different dimension can beat stronger rivals; Mature technology used creatively lowers risk; Make the value obvious within seconds; Define the audience before the specification
+
+=== PlayPump Water System | Nonprofit and Humanitarian | Failure | Southern Africa | 2006-2010
+AR: مضخة بلاي بمب، مشاريع المياه الخيرية، حل غير مناسب، غياب تقييم الأثر
+S: PlayPump was a children's roundabout that pumped water as it turned. It won awards and tens of millions of dollars in pledges to install thousands of pumps in Africa. Evaluations found it worked worse than ordinary hand pumps, and the programme was stopped.
+H: The pumps cost several times more than hand pumps and needed far more turning than children's play could provide, so women often turned them by hand. Broken pumps took months to repair, and communities were often not asked whether they wanted them.
+C: Attractive idea funded before evidence; Technology worse than what it replaced; Communities not consulted; No maintenance system; Success measured by installations
+L: Evaluate impact independently before scaling; Ask the beneficiaries; Plan and fund maintenance; Measure outcomes for users, not units installed
+
+=== Haiti Earthquake Response | Nonprofit and Humanitarian | Mixed | Haiti | 2010-2012
+AR: زلزال هايتي، الاستجابة الإنسانية، تنسيق المنظمات، إشراك الجهات المحلية
+S: The January 2010 earthquake in Haiti killed a very large number of people and left more than a million homeless. Billions of dollars and thousands of organisations arrived. Emergency relief saved many lives, but coordination was weak and reconstruction was slow.
+H: The airport and port were damaged and the government had lost buildings and staff. Organisations often worked without coordinating with each other or with Haitian authorities, many meetings were held in languages local people did not use, and little funding went through local institutions.
+C: Destroyed logistics and local capacity; Too many uncoordinated actors; Local government and organisations bypassed; Short-term funding
+L: Coordinate through a common structure and include local authorities; Logistics determine the speed of relief; Strengthen local capacity; Plan the transition from relief to recovery early
+
+=== Global Polio Eradication Initiative | Nonprofit and Humanitarian | Mixed | Global | 1988-2024
+AR: استئصال شلل الأطفال، حملات التحصين، الوصول إلى المناطق الصعبة، ثقة المجتمع
+S: Launched in 1988 with a target of the year 2000, the initiative has reduced polio cases by more than 99 percent. Eradication is not complete, because the virus persists in a few areas affected by conflict and mistrust.
+H: The programme built a worldwide network of vaccinators and laboratories and repeated mass campaigns. The last cases are the hardest, in places with insecurity, rumours and population movement. Deadlines have been missed several times.
+C: Global partnership with strong funding; Surveillance network; Last-mile problems of security and trust; Repeatedly optimistic deadlines
+L: The last percent of a goal can cost as much as the rest; Community trust is a critical success factor; Set deadlines with realistic assessment of the hardest part; Infrastructure built for one goal can serve others
+
+=== Grameen Bank Microcredit | Nonprofit and Humanitarian | Success | Bangladesh | 1976-2006
+AR: بنك غرامين، التمويل الأصغر، مشروع تجريبي، تمكين المرأة، التوسع التدريجي
+S: Grameen Bank began as an experiment lending small sums to poor villagers without collateral and grew to serve millions of borrowers, mostly women. Its founder and the bank received the Nobel Peace Prize in 2006.
+H: The first loans were from the founder's own pocket to a few dozen people in one village. The model of small groups, weekly repayments and staff who visit villages was refined through pilots before becoming a bank in 1983.
+C: Small pilot with direct observation; Design fitted to borrowers' lives; Gradual scaling; Group responsibility; Persistent leadership
+L: Start small and learn from users; Design the service around the beneficiary's constraints; Scale after the model is stable; Social goals need a sustainable financial model
+
+=== Indian Ocean Tsunami Response | Nonprofit and Humanitarian | Mixed | South and Southeast Asia | 2004-2007
+AR: تسونامي المحيط الهندي، الإغاثة الدولية، تنسيق المساعدات، إعادة الإعمار
+S: The December 2004 tsunami killed about 230,000 people in more than a dozen countries. The response attracted about 14 billion dollars in aid. Relief was fast and generous, but evaluations found duplication and competition between agencies.
+H: Hundreds of organisations arrived, some without relevant experience. Aid was sometimes supplied according to what donors offered rather than what people needed. A joint evaluation led to reforms in humanitarian coordination, including sector clusters with lead agencies.
+C: Exceptional funding; Too many actors with weak coordination; Supply-driven aid; Systematic joint evaluation afterwards
+L: Assess needs with affected people before delivering; Assign lead agencies by sector; Evaluate jointly and reform the system; More money does not solve coordination
+
+=== Chile San Jose Mine Rescue | Mining and Heavy Industry | Success | Chile | 2010
+AR: إنقاذ عمال منجم تشيلي، إدارة الأزمات، خطط متوازية، قيادة فرق متعددة
+S: In August 2010 a collapse trapped 33 miners about 700 metres underground in Chile. All were rescued alive after 69 days.
+H: The government took over the rescue and appointed an experienced mining engineer to lead. After the miners were found alive on day 17, three different drilling plans were run in parallel so that a failure of one would not stop the rescue. Experts and equipment came from several countries, and families were kept informed.
+C: Clear leadership and full sponsorship; Parallel solution paths; Openness to outside expertise; Honest communication; Attention to the miners' health and morale
+L: In high uncertainty, run options in parallel; A leader should bring in experts and shield the team from pressure; Communicate honestly with stakeholders; Manage the human side as carefully as the technical
+
+=== Brumadinho Tailings Dam Collapse | Mining and Heavy Industry | Failure | Brazil | 2019
+AR: انهيار سد برومادينيو، سدود المخلفات، سلامة المناجم، تضارب المصالح في التدقيق
+S: A tailings dam at an iron ore mine in Brumadinho, Brazil collapsed in January 2019, and the mud killed 270 people, many of them in the mine's canteen and offices directly below the dam.
+H: The dam was of the upstream type, the least stable design. Instruments had shown problems, yet the dam held a stability certificate from an auditor paid by the mining company. A similar dam partly owned by the same company had failed in 2015.
+C: Risky dam design kept in use; Warning signs not acted upon; Auditor dependent on the client; Buildings located in the flood path; Lessons from the earlier failure not applied
+L: Independent assurance must be truly independent; Do not place people below a hazard; Apply lessons from earlier failures across all sites; Act on monitoring data
+
+=== Pascua-Lama Gold Project | Mining and Heavy Industry | Failure | Chile and Argentina | 2009-2013
+AR: مشروع باسكوا لاما، تعدين الذهب، الترخيص البيئي، معارضة المجتمع، تجاوز التكلفة
+S: Pascua-Lama was a gold and silver mine high in the Andes on the border of Chile and Argentina. Its estimate rose from about 3 billion dollars to about 8.5 billion, and in 2013 Chilean authorities suspended it for environmental violations. Billions were written off.
+H: The site is at very high altitude near glaciers that feed valleys used by farmers. Water management works required by the permit were not built properly. Communities and courts opposed the project, and it had two countries' regulations to satisfy.
+C: Environmental commitments not delivered; Community opposition underestimated; Extreme site conditions; Cost escalation; Cross-border complexity
+L: Treat permit conditions as critical scope; Social licence is as important as the legal licence; Add contingency for extreme sites; Engage communities early and honestly
+
+=== Oyu Tolgoi Underground Mine | Mining and Heavy Industry | Mixed | Mongolia | 2016-2023
+AR: منجم أويو تولغوي، تعدين النحاس، ظروف جيولوجية، العلاقة مع الحكومة المضيفة
+S: The underground expansion of the Oyu Tolgoi copper mine in Mongolia was approved at about 5.3 billion dollars. Difficult ground conditions forced a redesign, cost rose to about 7 billion and first production slipped by about two years, to 2023.
+H: The rock was weaker than expected, requiring changes to the mine design. The relationship between the operator and the government, a part owner, was strained over costs and benefits and was renegotiated.
+C: Geotechnical uncertainty; Redesign during execution; Tension with host government; Remote location
+L: Invest in ground investigation before fixing the baseline; Keep contingency for geological risk; Maintain a transparent relationship with the host government; Report cost changes early
+
+=== Cyberpunk 2077 Launch | Media and Games | Failure | Poland | 2012-2020
+AR: سايبربنك 2077، إطلاق لعبة، ضغط الموعد، الإرهاق، الجودة عند الإصدار
+S: Cyberpunk 2077 was released in December 2020 after three delays. On older consoles it was full of bugs and performed so badly that it was removed from the PlayStation store for six months and refunds were offered. It was repaired over the following years.
+H: The game had been marketed for years and expectations were very high. Management committed to dates that developers thought unrealistic, and the team worked long periods of overtime. Review copies were given only for the best platform.
+C: Dates set by marketing and investors; Scope too large for the old consoles; Known quality problems hidden; Prolonged crunch
+L: Release when quality criteria are met on every promised platform; Reduce scope or platforms rather than quality; Hiding problems destroys trust; Sustained overtime lowers quality
+
+=== No Man's Sky | Media and Games | Mixed | United Kingdom | 2013-2018
+AR: نو مانز سكاي، وعود تسويقية، إدارة التوقعات، التعافي بعد الإطلاق
+S: No Man's Sky, made by a very small studio, launched in 2016 without several features described before release and received a strong backlash. The team kept working, released years of free updates, and the game's reputation recovered.
+H: Interviews before release described features that were hoped for but not finished. After launch the studio stopped talking and concentrated on delivering updates that added the missing features and more.
+C: Promises beyond what was built; Small team under pressure; Recovery through sustained delivery; Communicating after delivering
+L: Communicate only what is certain to ship; Manage expectations as actively as scope; A product can recover through consistent delivery; Protect a small team from marketing pressure
+
+=== Toy Story 2 | Media and Games | Success | United States | 1997-1999
+AR: حكاية لعبة 2، بيكسار، إعادة العمل، ثقافة المراجعة الصريحة، النسخ الاحتياطي
+S: Toy Story 2 was first planned as a direct-to-video film. Nine months before the cinema release, Pixar's leaders judged the story not good enough and remade most of the film. It became a critical and commercial success. During production most of the film's files were also deleted by accident and recovered from a copy at an employee's home.
+H: The original directors' team was reinforced by the studio's most experienced creative group, who rewrote the story in a weekend and led an intense production. Pixar later created its peer review practice and paid more attention to workload.
+C: Leadership willing to restart for quality; Trusted experienced team; Honest peer review; Backup found by luck
+L: Quality problems should be faced early and openly; A trusted peer review group improves work; Test backups, do not rely on luck; Heroic effort has a human cost
+
+=== Duke Nukem Forever | Media and Games | Failure | United States | 1997-2011
+AR: ديوك نيوكم فوريفر، زحف النطاق، غياب موعد نهائي، تغيير التقنية
+S: Duke Nukem Forever was announced in 1997 and released in 2011 to poor reviews. It became a symbol of endless development.
+H: The studio was self-funded and repeatedly restarted work to adopt newer graphics engines and to add features seen in competitors' games. There was no fixed plan or deadline. The studio eventually ran out of money and another company finished the game.
+C: No baseline scope or schedule; Repeated technology changes; Perfectionism; Self-funding that removed outside discipline
+L: Freeze technology and scope at some point; A deadline is a useful constraint; Chasing competitors' features never ends; Governance matters in creative projects too

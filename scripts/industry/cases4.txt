@@ -1,0 +1,202 @@
+=== Euro Disney Opening | Tourism and Hospitality | Mixed | France | 1987-1995
+AR: يورو ديزني، ديزني لاند باريس، الاختلاف الثقافي، توقعات الطلب، إعادة الهيكلة المالية
+S: Euro Disney opened near Paris in 1992 and lost close to a billion dollars in its first two years. After a financial restructuring and changes to prices and operations it became the most visited paid attraction in Europe.
+H: Disney assumed European visitors would behave like Americans and Japanese. Visitors stayed fewer nights, spent less on food and souvenirs, and expected wine with meals, which the park did not serve at first. Too many hotel rooms were built, debt was high, and a recession arrived.
+C: Assumptions copied from other markets; Hotel capacity and debt sized on optimistic forecasts; Cultural habits not studied; Economic downturn at opening
+L: Validate demand assumptions in the local market; Adapt the product to local culture; Stage capacity investment; Design financing that can survive a slow start
+
+=== Marriott and Starwood Reservation Data Breach | Tourism and Hospitality | Failure | United States | 2014-2018
+AR: ماريوت وستاروود، اختراق بيانات النزلاء، الفحص النافي للجهالة، مخاطر الاندماج
+S: In 2018 Marriott revealed that attackers had been inside the Starwood guest reservation database since 2014, two years before Marriott bought Starwood. Records of up to about 380 million guests were exposed, including passport numbers.
+H: The intrusion was not discovered during the acquisition due diligence or during two years of integration. The Starwood system kept running separately until a security tool raised an alert.
+C: Security not examined deeply in the acquisition; Old systems kept in operation for a long integration; Sensitive data stored for longer than necessary; Slow detection
+L: Include cybersecurity assessment in due diligence; Treat acquired systems as untrusted until verified; Keep only the personal data you need; Plan the retirement of legacy systems with dates
+
+=== Thomas Cook Collapse | Tourism and Hospitality | Failure | United Kingdom | 2007-2019
+AR: توماس كوك، إفلاس شركة سياحة، الديون، التحول الرقمي المتأخر، إعادة المسافرين
+S: Thomas Cook, a 178-year-old travel company, collapsed in September 2019. About 150,000 British holidaymakers were brought home by the government in the largest peacetime repatriation in UK history.
+H: A merger in 2007 left the company with heavy debt and hundreds of high-street shops while customers moved to online booking and low-cost airlines. Profits went to interest payments. A rescue deal failed when lenders asked for more funds.
+C: Debt from acquisitions; Slow response to online competitors; High fixed cost of shops and aircraft; Several transformation attempts not completed
+L: Debt removes the room to transform; Respond early to changes in customer behaviour; Transformation programmes need funding and time; Have contingency plans for customers when a provider fails
+
+=== Jewel Changi Airport | Tourism and Hospitality | Success | Singapore | 2013-2019
+AR: مطار شانغي، جوهرة شانغي، تجربة المسافر، مشروع متعدد الاستخدامات، العمل بجوار مطار عامل
+S: Jewel is a glass dome complex at Singapore's Changi Airport with gardens, an indoor waterfall, shops and hotel, opened in 2019 at about 1.7 billion Singapore dollars. It increased terminal capacity and became an attraction itself.
+H: The complex was built on a former car park between working terminals, so construction was planned around airport operations and much heavy work was done at night. The airport partnered with a retail developer, and the opening was preceded by preview periods for the public to test operations.
+C: Clear strategic goal to strengthen the hub; Partnership with an experienced retail developer; Careful phasing next to live operations; Trial operations before opening
+L: Building inside a live operation needs detailed phasing and stakeholder coordination; Combine partners' strengths; Use soft openings to find problems; Customer experience can be a strategic asset
+
+=== Saudi Tourist e-Visa Launch | Tourism and Hospitality | Success | Saudi Arabia | 2019
+AR: التأشيرة السياحية الإلكترونية، السياحة في السعودية، رؤية 2030، الخدمات الرقمية
+S: In September 2019 Saudi Arabia opened to international leisure tourists with an electronic visa for citizens of 49 countries, issued online in minutes. Hundreds of thousands of visas were issued in the first months.
+H: The launch combined several agencies: tourism, foreign affairs, interior and border systems. The visa process was designed to be simple, with online application and payment and visa on arrival for eligible travellers. It was announced together with regulations for visitors and investment plans for destinations.
+C: Clear national goal under Vision 2030; Simple digital process; Coordination between agencies; Launch aligned with events and marketing
+L: Cross-agency services need one owner and integrated systems; Simplicity drives adoption; Coordinate launch with regulations and communication; Readiness of destinations must follow access
+
+=== Human Genome Project | Pharma and Research | Success | Global | 1990-2003
+AR: مشروع الجينوم البشري، بحث علمي دولي، مشاركة البيانات، التقدم التقني، الانتهاء قبل الموعد
+S: The Human Genome Project sequenced the human genome. It was planned for 15 years and about 3 billion dollars, and finished in 2003, about two years early and under budget.
+H: Research centres in six countries worked under shared rules, including releasing data publicly within 24 hours. The project started with easier goals such as mapping and smaller organisms while the technology improved. Competition from a private company pushed the public project to accelerate.
+C: Clear end goal with intermediate milestones; International coordination with common standards; Investment in technology that reduced cost each year; Open data; Competitive pressure
+L: Set milestones that build capability; Plan for technology to improve during long projects; Agree data and quality standards early; Competition can focus a project
+
+=== Pfizer-BioNTech COVID-19 Vaccine Development | Pharma and Research | Success | Global | 2020
+AR: لقاح فايزر بيونتك، تطوير اللقاحات، تنفيذ المراحل بالتوازي، التصنيع على مسؤولية الشركة
+S: Pfizer and BioNTech developed, tested and gained emergency authorisation for a COVID-19 vaccine in under a year, a process that normally takes about a decade.
+H: The mRNA technology had been in development for years. Trial phases that normally run one after another were overlapped, manufacturing capacity was built before results were known, and regulators reviewed data as it arrived. The large trial enrolled more than 40,000 people. Cold-chain distribution was designed in parallel.
+C: Platform technology ready before the crisis; Phases run in parallel at financial risk; Rolling regulatory review; Very clear priority and funding; Close partnership between two companies
+L: Speed came from parallel work and accepted financial risk, not from skipping safety steps; Early capability investment enables fast response; Involve regulators continuously; Plan distribution with development
+
+=== Superconducting Super Collider | Pharma and Research | Failure | United States | 1987-1993
+AR: المصادم الفائق، إلغاء مشروع علمي، تجاوز التكلفة، دعم سياسي، إدارة أصحاب المصلحة
+S: The Superconducting Super Collider was to be the world's largest particle accelerator, with an 87 kilometre tunnel in Texas. Its estimate rose from about 4.4 billion dollars to more than 11 billion, and Congress cancelled it in 1993 after about 2 billion had been spent.
+H: Design changes and better estimates increased cost. Expected contributions from other countries did not arrive. The project was managed by scientists with little experience of large construction, reviews criticised its cost control, and political support faded.
+C: Rising cost estimate; No international partners; Weak project control systems; Loss of political support
+L: Publicly funded megaprojects must maintain their sponsors continuously; Secure partner commitments before starting; Scientific leadership needs professional project management; Credible cost reporting protects trust
+
+=== Large Hadron Collider | Pharma and Research | Success | Switzerland | 1994-2012
+AR: مصادم الهادرونات الكبير، سيرن، تعاون دولي، التعافي من حادث، مشروع علمي عملاق
+S: CERN built the Large Hadron Collider in a 27 kilometre tunnel with contributions from many countries. It started in 2008, suffered a serious fault nine days later, restarted in 2009 and discovered the Higgs boson in 2012.
+H: The project reused an existing tunnel and CERN's infrastructure. Countries contributed components as well as money. An electrical connection between magnets failed in 2008 and damaged dozens of magnets. CERN explained the fault openly, repaired it in about a year, and ran at lower energy until all connections were strengthened.
+C: Stable institution with long-term funding; Reuse of existing infrastructure; In-kind contributions that tied partners in; Transparent handling of failure; Cautious restart
+L: Stable governance carries projects through setbacks; Reuse reduces cost and risk; Communicate failures openly; Return to operation in steps after an incident
+
+=== Pfizer Exubera Inhaled Insulin | Pharma and Research | Failure | United States | 2006-2007
+AR: إكسوبيرا، الإنسولين المستنشق، فشل منتج دوائي، احتياج المريض، أبحاث السوق
+S: Exubera was the first inhaled insulin. Pfizer expected sales of about 2 billion dollars a year, but sales were tiny and the product was withdrawn in 2007 after about a year, with a charge of about 2.8 billion dollars.
+H: The inhaler was large and awkward to use in public, doses were in unfamiliar units, lung function tests were required, and the price was higher than injections. Meanwhile injection pens had become small and nearly painless. Doctors and insurers saw little benefit.
+C: Solved a problem that had become smaller; Device not designed around patients; Higher price without better outcomes; Over-optimistic forecast
+L: Test the product with real users in real settings; Compare against the improving alternative, not the old one; Involve payers and prescribers early; Challenge sales forecasts
+
+=== Denver International Airport Baggage System | Transportation | Failure | United States | 1991-1995
+AR: مطار دنفر، نظام الأمتعة الآلي، تأخير الافتتاح، تعقيد تقني، تغييرات متأخرة
+S: Denver's new airport planned an automated baggage system for the whole airport. The system did not work, delayed the airport's opening by 16 months and added about 560 million dollars in cost. It was used by only one airline and was scrapped in 2005.
+H: The decision to automate the entire airport was made about two years before opening, after the terminal design was fixed, although experts considered the time too short. Airlines asked for changes during construction. In demonstrations, carts crashed and bags were thrown off.
+C: Complexity far beyond previous systems; Decision made too late; Building design constrained the system; Changing requirements; No backup system planned
+L: Do not put unproven technology on the critical path; Listen when experts say the schedule is impossible; Decide major systems before fixing the building design; Plan a fallback from the beginning
+
+=== Heathrow Terminal 5 | Transportation | Mixed | United Kingdom | 2002-2008
+AR: مطار هيثرو، المبنى الخامس، عقد تحمّل المخاطر، جاهزية التشغيل، فشل يوم الافتتاح
+S: Terminal 5 was built on time and on budget at about 4.3 billion pounds using an innovative contract in which the owner kept the risk and worked in integrated teams with suppliers. The opening in March 2008 was chaotic: hundreds of flights were cancelled and more than 20,000 bags were delayed.
+H: Construction was a model of collaboration and risk management. The opening failed because staff were not familiar with the building: they could not find parking or pass security quickly, and could not log in to the baggage system. Testing and training had been shortened when construction used some of the time.
+C: Construction success: integrated teams, owner-held risk, rehearsal of difficult work; Opening failure: insufficient staff training and trials; Baggage software issues; Whole operation moved in one night
+L: The project is not finished until operations work; Protect time for operational readiness and trials; Move operations in phases; Collaborative contracts suit complex projects
+
+=== Crossrail Elizabeth Line | Transportation | Mixed | United Kingdom | 2009-2022
+AR: كروس ريل، خط إليزابيث، تكامل الأنظمة، تأخير الافتتاح، تقارير متفائلة
+S: Crossrail built a new railway under London. Tunnelling went well, but the opening planned for December 2018 was cancelled a few months before the date. The line opened in May 2022, and the cost rose from 14.8 billion pounds to about 19 billion.
+H: The complexity of fitting out stations and integrating three signalling systems and new trains was underestimated. Each contractor reported its own progress, and the programme lacked a realistic integrated plan. Management remained confident until late.
+C: Systems integration left to the end and underestimated; Many contracts with no integrated schedule; Optimism in reporting; Focus on civil works over railway systems
+L: Plan from the operating railway backwards; Appoint a clear owner for systems integration; Seek independent assurance on progress; Civil works completion is not the finish line
+
+=== California High-Speed Rail | Transportation | Failure | United States | 2008-2024
+AR: القطار فائق السرعة في كاليفورنيا، تجاوز التكلفة، نزع الملكيات، التمويل غير المضمون
+S: California voters approved a high-speed railway from San Francisco to Los Angeles in 2008, estimated at about 33 billion dollars with completion by 2020. Estimates have passed 100 billion dollars, and work is limited to a section in the Central Valley.
+H: Construction began before land was acquired, utilities were moved or the route was final. Funding for the whole line was never secured. Political compromises lengthened the route, and lawsuits and environmental reviews took years.
+C: Start of construction before land and design were ready; Funding secured for only a fraction; Route shaped by politics; Organisation without high-speed rail experience
+L: Do not start construction without land, permits and funding; Build a usable segment first; Use experienced delivery organisations; Honest early estimates preserve public trust
+
+=== Dubai Metro | Transportation | Success | United Arab Emirates | 2005-2011
+AR: مترو دبي، مترو بدون سائق، موعد افتتاح ثابت، عقد تصميم وتنفيذ، هيئة الطرق والمواصلات
+S: Dubai built a driverless metro, and the Red Line opened on 9 September 2009 as publicly promised, about four years after construction began. The cost rose substantially from the original contract because of added stations and design changes.
+H: The Roads and Transport Authority used a design-and-build contract with a consortium of Japanese and Turkish companies. To keep the date, the line opened with 10 of its 29 stations and the rest opened in the following months. The Green Line followed in 2011.
+C: Committed sponsor and fixed public date; Single consortium responsible for design and construction; Phased opening; Scope additions that raised cost
+L: A fixed date can be met by phasing scope; Late changes are paid for in cost; A single point of responsibility simplifies interfaces; Publish dates only with a fallback plan
+
+=== Madrid Metro Extension | Transportation | Success | Spain | 1995-2003
+AR: مترو مدريد، توسعة سريعة، تقنيات مجرّبة، فريق مالك صغير وخبير، تكلفة منخفضة
+S: Madrid added more than 120 kilometres of metro and dozens of stations in two four-year programmes, at about half the usual time and cost per kilometre of comparable cities.
+H: A small experienced owner team made decisions quickly. It refused untested technology and signature architecture, used a standard station design, and ran many tunnelling machines at once. Contractors were chosen on experience as well as price and problems were solved on site.
+C: Proven technology only; Standard repeated designs; Small expert owner team with authority; Parallel work fronts; Programmes matched to political terms
+L: Speed reduces exposure to risk; Standardise and repeat; A competent owner is the best cost control; Avoid being first with a technology
+
+=== Edinburgh Trams | Transportation | Failure | United Kingdom | 2007-2014
+AR: ترام إدنبرة، نزاعات العقود، تحويل المرافق، تجاوز التكلفة، تقليص النطاق
+S: Edinburgh's tram line opened in 2014, three years late, at about 776 million pounds against a budget of 375 million for a larger network. Only about half of the planned route was built.
+H: The contract was signed with the design incomplete and utility diversions unfinished. The client believed the price was fixed, while the contractor claimed for every change, and work stopped for long periods during disputes. An inquiry criticised the delivery company and the council.
+C: Contract signed before design was complete; Utilities under the streets not known; Misunderstood risk allocation; Inexperienced delivery body; Adversarial relationship
+L: Complete design and utility surveys before contracting; Make sure both sides understand who holds each risk; Resolve disputes quickly; Clients need capability to manage complex contracts
+
+=== Riyadh Metro | Transportation | Mixed | Saudi Arabia | 2013-2024
+AR: مترو الرياض، مشروع النقل العام، ائتلافات دولية، تحويل المرافق، مشروع عملاق
+S: Riyadh Metro is a network of six driverless lines, about 176 kilometres and 85 stations, built at once under contracts of about 22.5 billion dollars. It opened in stages from December 2024, several years later than the original target.
+H: Three international consortia built the lines in parallel across a busy city. Work required very large utility diversions and traffic management. Schedules were affected by changes, economic conditions and the pandemic.
+C: Building a whole network at once gave scale and speed of construction; Strong government sponsorship; Utility diversion and interfaces between consortia were major challenges; External events extended the schedule
+L: Utility relocation is a critical path item in city projects; Coordinate interfaces between contractors centrally; Plan for long testing and trial running; Building a full network together gives network benefits on day one but concentrates risk
+
+=== Tokaido Shinkansen | Transportation | Success | Japan | 1959-1964
+AR: شينكانسن، القطار السريع الياباني، ابتكار مبني على تقنيات مجرّبة، موعد الأولمبياد
+S: Japan opened the first high-speed railway between Tokyo and Osaka in October 1964, days before the Tokyo Olympics, after about five years of construction. The cost was about double the budget, but the line was profitable within a few years and has an outstanding safety record.
+H: Engineers combined existing proven technologies in a new system: a dedicated track without level crossings, electric multiple units and automatic train control. The budget was deliberately understated to win approval, and the leaders resigned when the cost became known.
+C: Dedicated new line designed as one system; Combination of proven technologies; Fixed deadline; Strong technical leadership
+L: Innovation can come from integrating proven parts; Design the system as a whole; Understating the budget damages people even when the project succeeds; Long-term value can far exceed an overrun
+
+=== Masdar City | Real Estate and Urban Development | Mixed | United Arab Emirates | 2006-2020
+AR: مدينة مصدر، مدينة مستدامة، رؤية طموحة، تغيير النطاق، الأزمة المالية
+S: Masdar City in Abu Dhabi was announced as a zero-carbon, car-free city for about 50,000 residents, to be finished around 2016 at about 22 billion dollars. After the 2008 financial crisis the plan was scaled down and the timeline extended. It functions today as a smaller sustainable district and research hub.
+H: Early plans included a personal rapid transit system under the whole city and full reliance on on-site renewable energy. These proved too expensive, and the goals were changed to low carbon. Development continued in phases with commercial tenants.
+C: Very ambitious targets with unproven systems; Financial crisis; Demand slower than planned; Pragmatic revision of goals
+L: Phase large developments according to demand; Pilot new technologies before making them city-wide; Revising goals is better than abandoning the project; Separate the vision from the committed baseline
+
+=== Canary Wharf | Real Estate and Urban Development | Mixed | United Kingdom | 1988-2000
+AR: كناري وارف، التطوير العقاري، توقيت السوق، ربط المشروع بالنقل العام
+S: Canary Wharf turned disused London docks into a financial district. Its developer went bankrupt in 1992 when the property market fell and the transport link was late. The project was bought back, the underground line opened in 1999, and the district became a major success.
+H: The first phase of offices was built speculatively. Tenants hesitated to move to a location with poor transport, and the recession cut demand. Once the Jubilee Line extension arrived, occupancy and values rose.
+C: Infrastructure arrived later than the buildings; Speculative building financed by debt; Property cycle downturn; Long-term vision that was eventually proved right
+L: Tie development phases to the delivery of transport; Financing must survive a market downturn; Pre-letting reduces risk; Being right in the long term does not protect against running out of cash
+
+=== Jeddah Tower | Real Estate and Urban Development | Mixed | Saudi Arabia | 2013-2025
+AR: برج جدة، أطول برج في العالم، توقف المشروع، التمويل، المقاول الرئيسي
+S: Jeddah Tower is designed to exceed one kilometre in height and become the world's tallest building. Construction began in 2013, stopped around 2018 with roughly a third of the height built, and was reported to restart in the mid-2020s.
+H: The tower is the centrepiece of a larger urban development. Work stopped when the main contractor and key investors faced difficulties, and the pandemic extended the pause. Restarting required new contracting arrangements and inspection of the existing structure.
+C: Dependence on one main contractor; Financing and sponsor disruption; Extreme technical challenge; Long suspension
+L: Assess the financial strength of key contractors and sponsors; Plan how to protect and later restart a suspended project; Iconic projects need financing that survives shocks; Link a landmark to a viable wider development
+
+=== Ordos Kangbashi New District | Real Estate and Urban Development | Mixed | China | 2004-2016
+AR: أوردوس، المدن الجديدة، مدينة الأشباح، العرض قبل الطلب، التخطيط العمراني
+S: Kangbashi, a new district of Ordos in Inner Mongolia, was built for hundreds of thousands of people with funds from a coal boom. For years it was known as a ghost city because most buildings were empty. Occupancy grew later after the government moved schools and offices there.
+H: Housing was bought as investment rather than to live in. When coal prices fell, construction stopped on many sites. Authorities relocated good schools and administrative bodies to attract residents.
+C: Supply built far ahead of demand; Investment-driven purchases; Dependence on one commodity; Later measures to create reasons to move
+L: Build in phases linked to real occupancy; Jobs and services attract residents, buildings alone do not; Test demand assumptions against who will actually live there; Diversify the economic base
+
+=== King Abdullah Financial District | Real Estate and Urban Development | Mixed | Saudi Arabia | 2006-2021
+AR: مركز الملك عبدالله المالي، كافد، مشروع عقاري ضخم، تأخير، إعادة هيكلة الملكية
+S: The King Abdullah Financial District in Riyadh was launched in 2006 as a district of dozens of towers. It suffered long delays and cost increases. Ownership moved to the Public Investment Fund in 2018, the plan was revised to mixed use, and the district has since filled with companies.
+H: Many towers were built simultaneously without confirmed tenants, and infrastructure and the metro connection were not ready. The new owner completed infrastructure, added housing and entertainment, and attracted tenants through incentives and headquarters programmes.
+C: Building everything at once without secured demand; Infrastructure not ready; Change of ownership with a clearer strategy; Shift from offices only to mixed use
+L: Phase large districts and secure anchor tenants; Deliver infrastructure and transport with the buildings; A project in difficulty can recover with new governance and a revised business case; Mixed use reduces demand risk
+
+=== Tanganyika Groundnut Scheme | Agriculture and Food | Failure | Tanzania | 1947-1951
+AR: مشروع الفول السوداني في تنجانيقا، مشروع زراعي فاشل، غياب الدراسة التجريبية، ظروف الموقع
+S: The British government planned to grow peanuts on about 3 million acres in Tanganyika to supply vegetable oil. After four years and about 49 million pounds, only a small area had been cleared and the harvest was less than the seed planted. The scheme was abandoned.
+H: The plan was approved after a short survey and with no pilot. The land had hard soil and roots that broke the converted military tractors, rainfall was unreliable, and there was no nearby port or railway. Managers were former soldiers with little farming experience.
+C: No pilot or soil and rainfall study; Unsuitable equipment; Missing transport infrastructure; Political urgency; Management without domain knowledge
+L: Pilot agricultural projects for at least one full season; Check soil, water and logistics on site; Use local knowledge; Political urgency does not change nature
+
+=== Operation Flood | Agriculture and Food | Success | India | 1970-1996
+AR: عملية الفيضان، الثورة البيضاء، تعاونيات الألبان، التنمية الريفية، سلسلة التبريد
+S: Operation Flood built a national network of dairy cooperatives and made India the world's largest milk producer, raising the income of millions of small farmers.
+H: The programme copied the cooperative model of Anand in Gujarat: village societies collect milk twice a day, pay farmers by quality, and own the processing plants. The first phase was financed by selling donated milk powder. It expanded in three phases over about 25 years.
+C: Proven model replicated; Farmer ownership; Professional management; Phased expansion; Smart use of aid as capital
+L: Scale what already works locally; Give beneficiaries ownership; Build the whole chain from collection to market; Phase long programmes and review each phase
+
+=== Saudi Wheat Self-Sufficiency Programme | Agriculture and Food | Mixed | Saudi Arabia | 1980-2016
+AR: برنامج القمح السعودي، الاكتفاء الذاتي، استنزاف المياه الجوفية، الاستدامة، الأمن الغذائي
+S: With generous price support Saudi Arabia became self-sufficient in wheat in the 1980s and for a time one of the world's larger exporters. The programme used large volumes of non-renewable groundwater, so the government decided in 2008 to phase it out, and domestic purchases ended around 2016.
+H: Guaranteed prices well above world levels and subsidies for equipment and land led to rapid expansion with centre-pivot irrigation. Production rose far above national need. When the water cost became clear, policy shifted to imports, storage and investment abroad.
+C: Strong incentives achieved the production target quickly; Water resource limits not built into the goal; Decision to reverse based on evidence
+L: Define success with sustainability constraints, not output alone; Incentives work, so target them carefully; Review long programmes against resource data; Changing course on evidence is good governance
+
+=== Aral Sea Irrigation Projects | Agriculture and Food | Failure | Central Asia | 1960-1990
+AR: بحر آرال، مشاريع الري، كارثة بيئية، الآثار غير المقصودة، التخطيط المركزي
+S: Soviet irrigation projects diverted the two rivers feeding the Aral Sea to grow cotton. Production rose, but the sea lost most of its volume, the fishing industry disappeared, and salt and dust damaged health and farmland.
+H: Canals were long and unlined, so much water was lost. Planners knew the sea would shrink and accepted it. There was no mechanism for affected communities or scientists to change the plan.
+C: Single objective pursued without regard to side effects; Inefficient infrastructure; Environmental impact knowingly ignored; No stakeholder voice
+L: Assess environmental and social impact as part of the business case; Count long-term costs; Include affected communities in decisions; Monitor side effects and be ready to change
+
+=== India Green Revolution in Wheat | Agriculture and Food | Success | India | 1965-1975
+AR: الثورة الخضراء، البذور المحسنة، زيادة الإنتاج الزراعي، الأمن الغذائي
+S: Facing famine risk in the mid-1960s, India imported high-yield wheat seeds and introduced them with fertiliser and irrigation, first in Punjab and nearby states. Wheat production roughly doubled within several years and the country became self-sufficient in grain.
+H: Scientists tested the seeds in demonstration plots on farmers' own fields. The government imported seed in bulk, guaranteed purchase prices and supplied credit and fertiliser. Later criticism concerned groundwater use and regional inequality.
+C: Proven technology demonstrated locally; Package of seed, inputs, credit and price guarantee; Focus on regions with irrigation; Political commitment
+L: Demonstrate with users in their own conditions; Deliver the full package, not a single input; Start where conditions favour success; Watch long-term side effects
