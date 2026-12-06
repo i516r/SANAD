@@ -446,7 +446,7 @@ function Advisor({ user, language, setLanguage, theme, setTheme, onLogout, onSes
                 <div className="day-divider">{new Date(current.messages[0].createdAt).toDateString() === new Date().toDateString() ? t.today : new Date(current.messages[0].createdAt).toLocaleDateString(language === 'ar' ? 'ar' : 'en', { month: 'long', day: 'numeric', year: 'numeric' })}</div>
                 {current.messages.map(message => (
                    <motion.div initial={{ opacity: 0, y: reduceMotion ? 0 : 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduceMotion ? 0 : .32, ease: 'easeOut' }} className={`message ${message.role}`} key={message.id} data-testid={`message-${message.id}`}>
-                      {message.role === 'assistant' && <div className="message-avatar">N</div>}
+                      {message.role === 'assistant' && <div className="message-avatar"><SanadMark className="sanad-mark message-avatar__mark" /></div>}
                     <div className="message-body">
                       <div className="message-bubble" dir={textDirection(message.content)}>
                         {/* يعرض Markdown المحدود رد المستشار؛ أما نص المستخدم
@@ -478,7 +478,7 @@ function Advisor({ user, language, setLanguage, theme, setTheme, onLogout, onSes
                     </div>
                    </motion.div>
                 ))}
-                   {currentPending && <motion.div initial={{ opacity: 0, y: reduceMotion ? 0 : 8 }} animate={{ opacity: 1, y: 0 }} className="message" role="status" data-testid="status-generating"><div className="message-avatar">N</div><div className="message-body"><div className="message-bubble" dir={streamingText ? textDirection(streamingText) : undefined}>{streamingText
+                   {currentPending && <motion.div initial={{ opacity: 0, y: reduceMotion ? 0 : 8 }} animate={{ opacity: 1, y: 0 }} className="message" role="status" data-testid="status-generating"><div className="message-avatar"><SanadMark className="sanad-mark message-avatar__mark" /></div><div className="message-body"><div className="message-bubble" dir={streamingText ? textDirection(streamingText) : undefined}>{streamingText
                      /* أثناء البث يظهر النص كما وصل؛ وقبل أول جزء تظهر نقاط الكتابة. */
                      ? <div data-testid="text-streaming-reply"><AdvisorMarkdown content={streamingText} /></div>
                      : <div className="typing" aria-label={t.thinking}>{[0, 1, 2].map(index => <motion.span key={index} animate={reduceMotion ? undefined : { y: [0, -6, 0], opacity: [.4, 1, .4] }} transition={{ repeat: Infinity, duration: 1.2, delay: index * .16, ease: 'easeInOut' }} />)}</div>}</div><div className="message-meta">{t.thinking}</div></div></motion.div>}

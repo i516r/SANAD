@@ -150,6 +150,7 @@ html[data-theme="light"] { --logo-face: #014baa; --logo-fold: #ffffff; }
 .message { display: flex; gap: 13px; margin-bottom: 29px; }
 .message.user { justify-content: flex-end; }
 .message-avatar { width: 30px; height: 30px; flex: none; display: grid; place-items: center; margin-top: 3px; border: 1px solid #2c507e; border-radius: 10px; background: #192331; color: #3989f3; font: 600 15px var(--app-font-display); }
+.message-avatar__mark { width: 17px; height: 17px; }
 .message-body { min-width: 0; max-width: min(100%, 735px); }
 .message.user .message-body { max-width: min(80%, 570px); }
 .message-bubble { padding: 21px 24px; border: 1px solid #2e3641; border-radius: 6px 20px 20px 20px; background: #18191c; color: #e9e6e8; box-shadow: 0 9px 29px rgba(0,0,0,.15), 0 0 28px rgba(30,90,170,.07); font-size: 14px; line-height: 1.75; }
