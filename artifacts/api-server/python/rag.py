@@ -725,7 +725,13 @@ async def plan_from_history(history: list[dict[str, Any]]) -> str:
         # الخطة أطول من رد المحادثة (والعربية تستهلك رموزًا أكثر)، فحدّها أعلى وتُطلب بالبث
         # كي لا تنقطع مهلة الطلب الطويل.
         chain = _PLAN_PROMPT | _chat_model(local, api_key, max_tokens=10000, local_max_tokens=4000)
-        inputs = {"references": references, "messages": [*messages[-20:], HumanMessage(_PLAN_REQUEST)]}
+        # لغة الخطة تُحدد صراحةً من رسائل المستخدم كلها؛ بدونها كانت الخطة تُكتب بالعربية دائمًا.
+        text = " ".join(users)
+        arabic = len(re.findall(r"[؀-ۿ]", text))
+        latin = len(re.findall(r"[A-Za-z]", text))
+        language = "Arabic" if arabic and arabic >= latin else "English"
+        request = f"{_PLAN_REQUEST} Write the whole document, including its title, in {language}."
+        inputs = {"references": references, "messages": [*messages[-20:], HumanMessage(request)]}
 
         async def write(part: str) -> str:
             return "".join([_chunk_text(chunk.content) async for chunk in chain.astream({**inputs, "part": part})]).strip()

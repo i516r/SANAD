@@ -365,21 +365,5 @@ html[data-theme="light"] .file-chip-remove:hover { background: rgba(0,0,0,.08); 
 * { caret-color: transparent; }
 input, textarea, select, [contenteditable="true"] { caret-color: auto; }
 
-/* صفحة الترحيب: مبدّلا الوضع واللغة، ورابط «حول المطور» الصغير ونافذته. */
+/* صفحة الترحيب: مبدّلا الوضع واللغة. */
 .guest-controls { display: inline-flex; align-items: center; gap: 8px; }
-.guest-footer { position: absolute; inset-inline: 0; bottom: 18px; display: flex; justify-content: center; pointer-events: none; }
-.developer-link { pointer-events: auto; padding: 4px 8px; border: 0; background: none; color: #7d8189; font-size: 11px; letter-spacing: .02em; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(125,129,137,.4); cursor: pointer; }
-.developer-link:hover { color: #c6c8cb; }
-.developer-modal h2 { font-size: 26px; }
-.developer-email { display: inline-flex; align-items: center; gap: 7px; color: #589bf1; font-size: 13px; text-decoration: none; }
-.developer-email:hover { text-decoration: underline; }
-.developer-handle { margin: 0 0 10px !important; color: #f4f4f6 !important; font-size: 15px !important; font-weight: 700; }
-.developer-social { display: flex; flex-wrap: wrap; gap: 6px; }
-.developer-social a { padding: 6px 11px; border: 1px solid #363f4d; border-radius: 8px; background: #222730; color: #f4f4f6; font-size: 11px; font-weight: 700; text-decoration: none; }
-.developer-social a:hover { border-color: #014baa; background: #014baa; }
-html[data-theme="light"] .developer-link { color: #6b7078; }
-html[data-theme="light"] .developer-link:hover { color: #014baa; }
-html[data-theme="light"] .developer-email { color: #014baa; }
-html[data-theme="light"] .developer-handle { color: #141719 !important; }
-html[data-theme="light"] .developer-social a { border-color: #dcdfe3; background: #f3f0ed; color: #141719; }
-html[data-theme="light"] .developer-social a:hover { border-color: #014baa; background: #014baa; color: #fff; }
