@@ -130,8 +130,13 @@ def send_reset_code(email: str, code: str, language: str, minutes: int) -> None:
         message["From"] = formataddr(("SANAD", sender))
         message["To"] = email
         message.set_content(text)
-        message.add_alternative(html.replace("{LOGO}", f"cid:{LOGO_CID}"), subtype="html")
-        message.get_payload()[1].add_related(LOGO_PATH.read_bytes(), "image", "png", cid=f"<{LOGO_CID}>")
+        # رابط عام للشعار (MAIL_LOGO_URL) يظهر في Gmail أفضل من الصورة المضمّنة؛ وبدونه تُضمَّن الصورة.
+        logo_url = os.environ.get("MAIL_LOGO_URL", "").strip()
+        if logo_url.startswith("https://"):
+            message.add_alternative(html.replace("{LOGO}", escape(logo_url, quote=True)), subtype="html")
+        else:
+            message.add_alternative(html.replace("{LOGO}", f"cid:{LOGO_CID}"), subtype="html")
+            message.get_payload()[1].add_related(LOGO_PATH.read_bytes(), "image", "png", cid=f"<{LOGO_CID}>")
         context = ssl.create_default_context()
         # المنفذ 465 يبدأ بـ TLS مباشرة؛ غيره (587 غالبًا) يرقّي الاتصال بـ STARTTLS.
         if port == 465:
